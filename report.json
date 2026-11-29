@@ -25,7 +25,7 @@
         },
         {
           "type": "google",
-          "url": "https://www.gstatic.com/recaptcha/releases/4i3aN5wAweL7i3ADI7BSX4B-/recaptcha__en.js",
+          "url": "https://www.gstatic.com/recaptcha/releases/DqDoLJqJmjhqr0vRwNZ2MCHA/recaptcha__en.js",
           "details": {
             "id": "google",
             "message": "Use hosted Matomo instance"
@@ -33,15 +33,15 @@
         },
         {
           "type": "unknown",
-          "url": "https://cdn.tarteaucitron.io/css/tarteaucitron.min.css?v=1.37.0"
+          "url": "https://cdn.tarteaucitron.io/css/tarteaucitron.min.css?v=1.38.0"
         },
         {
           "type": "unknown",
-          "url": "https://cdn.tarteaucitron.io/lang/tarteaucitron.fr.min.js?v=1.37.0"
+          "url": "https://cdn.tarteaucitron.io/lang/tarteaucitron.fr.min.js?v=1.38.0"
         },
         {
           "type": "unknown",
-          "url": "https://cdn.tarteaucitron.io/tarteaucitron.services.min.js?v=1.37.0"
+          "url": "https://cdn.tarteaucitron.io/tarteaucitron.services.min.js?v=1.38.0"
         },
         {
           "type": "unknown",
@@ -50,12 +50,12 @@
       ],
       "cookies": [
         {
-          "name": "__cf_bm",
-          "value": "5EVhhQbzWGU.lhNmT2QNwhXppugpx2RPG1h27auabgQ-1795319520.3474553-1.0.1.1-fagFkhNXbCR6SnoqXlmxh.TKiaLk9Ls1_Qr6mFGlZajxh0Mw5KpPNG8UqqywZa2vuujxYzboc7ugXRc.JEM8DFfLN.Sc7pwYcXM5bQ72B8ItH1zxrtOnTJEl_TBZPw5M",
+          "name": "cf_clearance",
+          "value": "CncSwtmHPDY3J-AD86r1XyKjwMQZWsIcS5y_4esi06D2Wv6X7zDfRMeAVxv8BKo5XIE-Z5t5iRDFMBqN83vZpr34ZkecbkIr6TWfdObpikXI4jgmHXwPe3LY_vLmydaiz29o4QrzgZYwZklT2xTkDvaqESWVqQf6TVxeC-nqLDnBDu6odcUyBOmfZy-D8DDpddQblXUbrDE0E5kQUj8shYNJAUA_7x0zfGyTvnORy9dqxW80j06Kf_tTL9YTcfCocGpKprsynLGnQtz2T5vww9plhQvseC3HuRJfq2mMeV_etTL_5t0bI478c_iK9oPOeDYjV1mDbetL4OKz-hXOcWfgn-4VI3ZGQGwVJ6jG6mVB04yKy4tCOTpekgH5XGXQ9aLSJ0eVwtw08rAq0cwvxKXvZEZSdURbJsepeTBk-4OOJ9MoB7wtx4GcZLOtbHx60HZaIU-Lh5Bjxloxkme4RIy2o9xOFe2P3OrqJnxNeHBc-9usK-jNVdQ40OBFXJPt19HeHowOFp95Ski76_nK4fBMctCIIfoClpHbfVSoKipCa65akXwYSGp7lbeeVGp7ywBp4aOKL_dbvaLaV4Nl8z9XYaJDdqOzI7htcw1M8bKwbOP-8lxWk-Zihxo67RDIyv06g-SKkgzgkdsaoJz1RWb3YtmtfjHcw1-0Ubx8cKmZZauXLC_5bPvwEsMdFRUG4PRa6ai9bTZUgk_tF5frBwVMcQT9D1qlm0IIetzqtPYZhLIzF-g4IQ",
           "domain": ".ademe.fr",
           "path": "/",
-          "expires": 1795321320.354968,
-          "size": 206,
+          "expires": 1827462113.704906,
+          "size": 770,
           "httpOnly": true,
           "secure": true,
           "session": false,
@@ -66,12 +66,12 @@
           "sameParty": false
         },
         {
-          "name": "cf_clearance",
-          "value": "CrFTa6VbUqVLLPG7J4ust0KqPcMdQiJI6tTlubdKdSmF2KP0HBKmZn2Kd1ECGT-8fQpHSWQ4A8SU7I1hwQfi_gnygMKk1CFnDAKtSGgciC6c6u_wYm47iXxp0Lzav3rpd3gO2DEESQJSi5EzFkyyTigCYa_5dytneZj9fPYoYAEHgpuNigOg45nfJ2XyBsBG9KJwL7nonqSXDmYILOZ9uNFZ8A256WhJmTl0Nd6qSsMs6rAFJsqKDkGaaOsErOr2g7GxyUEA5wflYbQG_1QOd5OQr-M6rB1-QyZ2C1euJgQbmUoBnISAz3yEXtPdIjHgO1CMT-NKzrPJmaR12rK2HL129TkBIFdFG48LqAzyM9VR7RWqcVbj6Cfm9QLGzMw180C5KKnCi7LfKxl2vcq2vuMCtd6OsmAMAORX75QCqgflWjCYywNiWPri-RK_SwXf9s5XmqvamdjyVTEra460p9t-hKk3vQRu3Oy80bUsASM68Q3Zgck_WCoHNiBNTrg6p7zuioJ_tQ5DZ09kHiYR25SI5qBZaJE01ou13LdjBBxId4ftS6Cb0NSkSiZWRagmTrS36gQPnoWrLDC2xGpr19HXahQX-TKhxbvJD3r-kyc5Y3dkL3g2jYhYrFNvA-XIoBy7Kkm5eztb-iwPIOZA6JTgLwtniIBngeohJmM-a7x8C9lpjFLxeIfIUYzN-pydkNt46gZ84XylSX4Y51_mN4HoPl-6LBhDdiJ7MlKPj9wM7I1b4CJEYQ",
+          "name": "__cf_bm",
+          "value": "1W0merawuiY.vnIdcl1p46JVMb0ZMbOdnXSsGAqgx2Q-1795926113.6950388-1.0.1.1-q5GSUAyOzmBpSrUMntyphg6SXWE6LR0SLKCjkwnEAhyCrWm59sjj4FarTslFPpUySNKULUTC11BnQPMccseqyNlcFvn.0jJuYYqkENHTs.ndp4qSFPFU0Smd7XfJgPzm",
           "domain": ".ademe.fr",
           "path": "/",
-          "expires": 1826855520.354839,
-          "size": 770,
+          "expires": 1795927913.70507,
+          "size": 206,
           "httpOnly": true,
           "secure": true,
           "session": false,
@@ -85,16 +85,16 @@
       "headers": {
         "access-control-allow-origin": "*",
         "cf-cache-status": "DYNAMIC",
-        "cf-ray": "a5e4fa97c8977841-CDG",
+        "cf-ray": "a61ed3ff9f7f55f3-CDG",
         "content-encoding": "gzip",
         "content-security-policy": "frame-ancestors 'self' prod-eve.direct.prod.ademe-scw.fr pfe-det.ademe.fr;",
         "content-type": "text/html",
-        "date": "Sun, 22 Nov 2026 03:51:59 GMT",
-        "last-modified": "Tue, 15 Sep 2026 08:03:51 GMT",
+        "date": "Sun, 29 Nov 2026 04:21:53 GMT",
+        "last-modified": "Mon, 23 Nov 2026 11:11:07 GMT",
         "permissions-policy": "geolocation=(self), microphone=(), camera=(), fullscreen=*",
         "referrer-policy": "strict-origin",
         "server": "cloudflare",
-        "set-cookie": "__cf_bm=U8BZaG1Lj5_vt2H8_jYXwl5k1Mq7n2lDJoy8H4y3E.c-1795319519.9660788-1.0.1.1-ZSKH8Xuykc_Ci92yZJ5ZMFh1u6ltVqtyCQk5v0qfwr5asKOatgTE_n1.TEdF7bhIvCErPTlh717No_ZmId34ALH3mWIj4mLKS4N30HxwHmdsEvojnZClgLm_ieYN_EE4; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=ademe.fr; Expires=Sun, 22 Nov 2026 04:21:59 GMT",
+        "set-cookie": "__cf_bm=ecSX0sfhy_3ADVCBhTihqxhyjSGY97gNKHb8ukfcKcU-1795926113.212709-1.0.1.1-C8e0A.olr32Qe5dTfQi7xibYY9n4JcsVymm2MKyAAjecqAQv5VEqH7usTo081oEeYyVHiuswA7B8uF7eUOArK6tn.i0UFXWLbCafYWlHRyXQGiCf7Esss5frQO00cKi7; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=ademe.fr; Expires=Sun, 29 Nov 2026 04:51:53 GMT",
         "strict-transport-security": "max-age=16070400; includeSubDomains; preload",
         "vary": "Origin\naccept-encoding",
         "x-content-type-options": "nosniff",
@@ -104,7 +104,7 @@
       "endpoints": [
         {
           "hostname": "pfe-det.ademe.fr",
-          "ip": "104.18.1.202",
+          "ip": "104.18.0.202",
           "geoip": {
             "registered_country": {
               "geoname_id": 6252001,
@@ -180,7 +180,7 @@
         },
         {
           "hostname": "www.google.com",
-          "ip": "142.251.150.119",
+          "ip": "142.251.156.119",
           "geoip": {
             "continent": {
               "code": "NA",
@@ -234,7 +234,7 @@
         },
         {
           "hostname": "www.gstatic.com",
-          "ip": "142.251.155.120",
+          "ip": "142.251.150.120",
           "geoip": {
             "continent": {
               "code": "NA",
@@ -407,7 +407,7 @@
       {
         "requestedUrl": "https://pfe-det.ademe.fr/",
         "finalUrl": "https://pfe-det.ademe.fr/",
-        "fetchTime": "2026-11-22T03:55:09.139Z",
+        "fetchTime": "2026-11-29T04:26:13.983Z",
         "runWarnings": [],
         "categories": {
           "performance": {
@@ -418,7 +418,7 @@
               "snapshot"
             ],
             "id": "performance",
-            "score": 0.22
+            "score": 0.24
           },
           "accessibility": {
             "title": "Accessibility",
@@ -470,53 +470,53 @@
             "description": "Collects all available metrics.",
             "score": null,
             "scoreDisplayMode": "informative",
-            "numericValue": 11613,
+            "numericValue": 11622,
             "numericUnit": "millisecond",
             "details": {
               "type": "debugdata",
               "items": [
                 {
-                  "firstContentfulPaint": 6189,
-                  "firstMeaningfulPaint": 6480,
-                  "largestContentfulPaint": 11844,
-                  "interactive": 11613,
-                  "speedIndex": 6189,
-                  "totalBlockingTime": 591,
-                  "maxPotentialFID": 266,
-                  "cumulativeLayoutShift": 0.8653806508382162,
-                  "cumulativeLayoutShiftMainFrame": 0.8653806508382162,
-                  "totalCumulativeLayoutShift": 0.8653806508382162,
+                  "firstContentfulPaint": 6291,
+                  "firstMeaningfulPaint": 6447,
+                  "largestContentfulPaint": 11851,
+                  "interactive": 11622,
+                  "speedIndex": 6291,
+                  "totalBlockingTime": 522,
+                  "maxPotentialFID": 256,
+                  "cumulativeLayoutShift": 0.8606931508382163,
+                  "cumulativeLayoutShiftMainFrame": 0.8606931508382163,
+                  "totalCumulativeLayoutShift": 0.8606931508382163,
                   "observedTimeOrigin": 0,
-                  "observedTimeOriginTs": 21289499690,
+                  "observedTimeOriginTs": 22899270275,
                   "observedNavigationStart": 0,
-                  "observedNavigationStartTs": 21289499690,
-                  "observedFirstPaint": 585,
-                  "observedFirstPaintTs": 21290084783,
-                  "observedFirstContentfulPaint": 585,
-                  "observedFirstContentfulPaintTs": 21290084783,
-                  "observedFirstContentfulPaintAllFrames": 585,
-                  "observedFirstContentfulPaintAllFramesTs": 21290084783,
-                  "observedFirstMeaningfulPaint": 585,
-                  "observedFirstMeaningfulPaintTs": 21290084783,
-                  "observedLargestContentfulPaint": 912,
-                  "observedLargestContentfulPaintTs": 21290411393,
-                  "observedLargestContentfulPaintAllFrames": 912,
-                  "observedLargestContentfulPaintAllFramesTs": 21290411393,
-                  "observedTraceEnd": 3155,
-                  "observedTraceEndTs": 21292654940,
-                  "observedLoad": 824,
-                  "observedLoadTs": 21290323495,
-                  "observedDomContentLoaded": 0,
-                  "observedDomContentLoadedTs": 21289500051,
-                  "observedCumulativeLayoutShift": 0.8653806508382162,
-                  "observedCumulativeLayoutShiftMainFrame": 0.8653806508382162,
-                  "observedTotalCumulativeLayoutShift": 0.8653806508382162,
-                  "observedFirstVisualChange": 583,
-                  "observedFirstVisualChangeTs": 21290082690,
-                  "observedLastVisualChange": 911,
-                  "observedLastVisualChangeTs": 21290410690,
-                  "observedSpeedIndex": 851,
-                  "observedSpeedIndexTs": 21290350569
+                  "observedNavigationStartTs": 22899270275,
+                  "observedFirstPaint": 558,
+                  "observedFirstPaintTs": 22899828022,
+                  "observedFirstContentfulPaint": 558,
+                  "observedFirstContentfulPaintTs": 22899828022,
+                  "observedFirstContentfulPaintAllFrames": 558,
+                  "observedFirstContentfulPaintAllFramesTs": 22899828022,
+                  "observedFirstMeaningfulPaint": 558,
+                  "observedFirstMeaningfulPaintTs": 22899828022,
+                  "observedLargestContentfulPaint": 843,
+                  "observedLargestContentfulPaintTs": 22900112827,
+                  "observedLargestContentfulPaintAllFrames": 843,
+                  "observedLargestContentfulPaintAllFramesTs": 22900112827,
+                  "observedTraceEnd": 3109,
+                  "observedTraceEndTs": 22902379431,
+                  "observedLoad": 769,
+                  "observedLoadTs": 22900039152,
+                  "observedDomContentLoaded": 1,
+                  "observedDomContentLoadedTs": 22899271183,
+                  "observedCumulativeLayoutShift": 0.8606931508382163,
+                  "observedCumulativeLayoutShiftMainFrame": 0.8606931508382163,
+                  "observedTotalCumulativeLayoutShift": 0.8606931508382163,
+                  "observedFirstVisualChange": 558,
+                  "observedFirstVisualChangeTs": 22899828275,
+                  "observedLastVisualChange": 842,
+                  "observedLastVisualChangeTs": 22900112275,
+                  "observedSpeedIndex": 787,
+                  "observedSpeedIndexTs": 22900057300
                 },
                 {
                   "lcpInvalidated": false
@@ -538,18 +538,18 @@
                   "numScripts": 15,
                   "numStylesheets": 2,
                   "numFonts": 3,
-                  "numTasks": 1355,
-                  "numTasksOver10ms": 14,
-                  "numTasksOver25ms": 8,
-                  "numTasksOver50ms": 3,
+                  "numTasks": 1351,
+                  "numTasksOver10ms": 12,
+                  "numTasksOver25ms": 7,
+                  "numTasksOver50ms": 2,
                   "numTasksOver100ms": 1,
                   "numTasksOver500ms": 0,
                   "rtt": 0,
-                  "throughput": 57534014.2092373,
-                  "maxRtt": 6.277999999999999,
-                  "maxServerLatency": 39.079,
-                  "totalByteWeight": 1777746,
-                  "totalTaskTime": 786.761999999998,
+                  "throughput": 63921090.796294786,
+                  "maxRtt": 6.494,
+                  "maxServerLatency": 13.438,
+                  "totalByteWeight": 1780134,
+                  "totalTaskTime": 744.4249999999995,
                   "mainDocumentTransferSize": 10372
                 }
               ]
@@ -601,7 +601,7 @@
       "cookiesCount": 2,
       "trackersGrade": "C",
       "trackersCount": 7,
-      "lighthouse_performance": 0.22,
+      "lighthouse_performance": 0.24,
       "lighthouse_performanceGrade": "E",
       "lighthouse_accessibility": 0.92,
       "lighthouse_accessibilityGrade": "A",
@@ -647,15 +647,15 @@
         },
         {
           "type": "unknown",
-          "url": "https://cdn.tarteaucitron.io/css/tarteaucitron.min.css?v=1.37.0"
+          "url": "https://cdn.tarteaucitron.io/css/tarteaucitron.min.css?v=1.38.0"
         },
         {
           "type": "unknown",
-          "url": "https://cdn.tarteaucitron.io/lang/tarteaucitron.fr.min.js?v=1.37.0"
+          "url": "https://cdn.tarteaucitron.io/lang/tarteaucitron.fr.min.js?v=1.38.0"
         },
         {
           "type": "unknown",
-          "url": "https://cdn.tarteaucitron.io/tarteaucitron.services.min.js?v=1.37.0"
+          "url": "https://cdn.tarteaucitron.io/tarteaucitron.services.min.js?v=1.38.0"
         },
         {
           "type": "unknown",
@@ -665,11 +665,27 @@
       "cookies": [
         {
           "name": "__cf_bm",
-          "value": "2TwGfWZrwaUymHPPcCQ6KhhKqLrEVugbuZpmGSOpoh0-1795319520.4200618-1.0.1.1-TtEksOaZfB8jp12fzFBliJV7E8W5vLdH3QYCGzPxRPztZAG3_1.0BU.W0mByMD_PnekoV5jVPW37h9PLG5QiiM74fG9aZxMBCvWZcAR91hmVmF2KE3fni7kRoKgE8AnF",
+          "value": "7CCAztw2DxjU2bzy.QuVFBxTpiYwhdeYXBEbvoXvojA-1795926113.7164729-1.0.1.1-yjdBsaaU8l_BujStdZzcBSQTl3svyypYK39g1V6svbJfCNa.Q64zSg_Lya3RU84jkEpeHGNo9_v9.Ms.blxYjQ83HQRskSu7.qyXb2nqWLYO7UM9lC1n4_fyC3r2cGmB",
           "domain": ".ademe.fr",
           "path": "/",
-          "expires": 1795321320.427026,
+          "expires": 1795927913.728924,
           "size": 206,
+          "httpOnly": true,
+          "secure": true,
+          "session": false,
+          "sameSite": "None",
+          "priority": "Medium",
+          "sourceScheme": "Secure",
+          "partitionKey": "https://ademe.fr",
+          "sameParty": false
+        },
+        {
+          "name": "cf_clearance",
+          "value": "CtVwzQLJnCNCLD-jl4koETEcXpAodkBOpF2DoZAgcccjk1PvMT0HIp0ni5ByrF1yZX5e8ZOgW1dG9A3EGH0mDW_Uw5YMzOSESjkDUJzaXmudjKMIWE7WewMvp8I7fJb5kTyfl3oSO7_6VzSI2Y_oMl2igetcA9W_vXKC52Z_Zquotps-_kWCKyLhczxKO9CH8yeaz7cIl06adnBTk5iQytbXGmMV9WtiRknGcKX4GIBs8o7ClSr7-p1u6qS454-5tS4xcENm_-UjymjUpXTqYrKMxii0WTK1ZaQ6EeQf3cKWCWgWIWBn90PdK8rTwEW1n2RpZUIuJQfEpYl4wlAC2InLxx_utHCVvnpEdKnwXbhEAjizOR0aLlepiLLpBKpET-JgXuU6cl7xHyuiZNrzCiSUkjF80CAsMIym7aV9TiAMu46rfVJJ82iGxWweAz6IoaBfzc-pJoSUB1zq7ElBxsttC9KquvFpsCihmwmFOwx07REXZ2zCC77QMqRy608JKCHTQY5ARr6SkLpRH7FmvuuOgqb359IDad9p1mfxOVei_VdQ6YklBCc8jyVFP5WPcjcwqrmR8t2b0dMnTHYaMIu_yFULCvsoSv-4b4NC3NOHiOgBHpECrEu0fI-pTUDIjMHPiXPlS5VyBTGpprT4XCUIj28YPgGEqtOXSiOYv1Z3hC5CM_LqJI5y8-4_EWerQ8aj1fseNS_OGHeH9zFghQLumcWu0OCDkf2HYrW-NQRhCq6MrgApPQ",
+          "domain": ".ademe.fr",
+          "path": "/",
+          "expires": 1827462113.728778,
+          "size": 770,
           "httpOnly": true,
           "secure": true,
           "session": false,
@@ -683,22 +699,22 @@
       "headers": {
         "cache-control": "max-age=0, must-revalidate, private",
         "cf-cache-status": "DYNAMIC",
-        "cf-ray": "a5e4fa97c8224e80-CDG",
+        "cf-ray": "a61ed3ff782bd64e-CDG",
         "content-encoding": "gzip",
         "content-security-policy": "frame-ancestors 'self';",
         "content-type": "text/html; charset=UTF-8",
-        "date": "Sun, 22 Nov 2026 03:52:00 GMT",
-        "expires": "Sun, 22 Nov 2026 03:52:00 GMT",
+        "date": "Sun, 29 Nov 2026 04:21:53 GMT",
+        "expires": "Sun, 29 Nov 2026 04:21:53 GMT",
         "permissions-policy": "geolocation=(self), microphone=(), camera=(), fullscreen=*",
         "referrer-policy": "strict-origin",
         "server": "cloudflare",
-        "server-timing": "intid;desc=1ba9c809d89dd54d",
-        "set-cookie": "__cf_bm=mpyfq2RPmeoWlalnbeuGCQGRN7fsVNVsVewlho9GS_8-1795319519.9697464-1.0.1.1-ZvtnJCgqgnZu7uJlDP1eQGX1d7TJF5loCYCpK9BcOdeSOECiU5sRAwo8O_ukAgJAaav5saWXl6cb5hxPmomu0udGj0nVPA742x0xzUcUPgzwWqaYzsXGuA3fF61yCo0V; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=ademe.fr; Expires=Sun, 22 Nov 2026 04:22:00 GMT",
+        "server-timing": "intid;desc=97083522a94eebd2",
+        "set-cookie": "__cf_bm=ngWjUZ6giMIN64tIXhOeHEfuiJ1Xusnl9NDBlRa5C68-1795926113.19169-1.0.1.1-bOSKYxNvPfhEUZ0BkM.lZAlQzqRh14vmPqE7Y73vnOycPDDvWfljTgKkTWEp7TESRb15lUCo_gQF_JmwIvPRyY8B06VmpetJIpV7Cd6A5L7bym1Ussr3rCIM9c..zEKB; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=ademe.fr; Expires=Sun, 29 Nov 2026 04:51:53 GMT",
         "strict-transport-security": "max-age=16070400; includeSubDomains; preload",
         "vary": "Accept-Encoding,Origin",
         "x-content-type-options": "nosniff",
         "x-frame-options": "sameorigin",
-        "x-powered-by": "PHP/8.1.31",
+        "x-powered-by": "PHP/8.4.28",
         "x-xss-protection": "1; mode=block"
       },
       "endpoints": [
@@ -836,7 +852,7 @@
         },
         {
           "hostname": "www.googletagmanager.com",
-          "ip": "172.217.22.72",
+          "ip": "142.251.142.8",
           "geoip": {
             "continent": {
               "code": "NA",
@@ -1009,7 +1025,7 @@
       {
         "requestedUrl": "https://renovfriches.ademe.fr/",
         "finalUrl": "https://renovfriches.ademe.fr/",
-        "fetchTime": "2026-11-22T03:53:34.702Z",
+        "fetchTime": "2026-11-29T04:23:30.617Z",
         "runWarnings": [],
         "categories": {
           "performance": {
@@ -1020,7 +1036,7 @@
               "snapshot"
             ],
             "id": "performance",
-            "score": 0.49
+            "score": 0.5
           },
           "accessibility": {
             "title": "Accessibility",
@@ -1072,53 +1088,53 @@
             "description": "Collects all available metrics.",
             "score": null,
             "scoreDisplayMode": "informative",
-            "numericValue": 8443,
+            "numericValue": 8266,
             "numericUnit": "millisecond",
             "details": {
               "type": "debugdata",
               "items": [
                 {
-                  "firstContentfulPaint": 2606,
-                  "firstMeaningfulPaint": 2606,
-                  "largestContentfulPaint": 10130,
-                  "interactive": 8443,
-                  "speedIndex": 5009,
-                  "totalBlockingTime": 165,
-                  "maxPotentialFID": 283,
+                  "firstContentfulPaint": 2569,
+                  "firstMeaningfulPaint": 2569,
+                  "largestContentfulPaint": 11049,
+                  "interactive": 8266,
+                  "speedIndex": 4831,
+                  "totalBlockingTime": 123,
+                  "maxPotentialFID": 231,
                   "cumulativeLayoutShift": 0.3740848999023437,
                   "cumulativeLayoutShiftMainFrame": 0.3740848999023437,
                   "totalCumulativeLayoutShift": 0.3740848999023437,
                   "observedTimeOrigin": 0,
-                  "observedTimeOriginTs": 21195085918,
+                  "observedTimeOriginTs": 22735867188,
                   "observedNavigationStart": 0,
-                  "observedNavigationStartTs": 21195085918,
-                  "observedFirstPaint": 264,
-                  "observedFirstPaintTs": 21195349910,
-                  "observedFirstContentfulPaint": 264,
-                  "observedFirstContentfulPaintTs": 21195349910,
-                  "observedFirstContentfulPaintAllFrames": 264,
-                  "observedFirstContentfulPaintAllFramesTs": 21195349910,
-                  "observedFirstMeaningfulPaint": 264,
-                  "observedFirstMeaningfulPaintTs": 21195349910,
-                  "observedLargestContentfulPaint": 279,
-                  "observedLargestContentfulPaintTs": 21195365043,
-                  "observedLargestContentfulPaintAllFrames": 279,
-                  "observedLargestContentfulPaintAllFramesTs": 21195365043,
-                  "observedTraceEnd": 2776,
-                  "observedTraceEndTs": 21197862071,
-                  "observedLoad": 438,
-                  "observedLoadTs": 21195524123,
+                  "observedNavigationStartTs": 22735867188,
+                  "observedFirstPaint": 179,
+                  "observedFirstPaintTs": 22736045833,
+                  "observedFirstContentfulPaint": 179,
+                  "observedFirstContentfulPaintTs": 22736045833,
+                  "observedFirstContentfulPaintAllFrames": 179,
+                  "observedFirstContentfulPaintAllFramesTs": 22736045833,
+                  "observedFirstMeaningfulPaint": 179,
+                  "observedFirstMeaningfulPaintTs": 22736045833,
+                  "observedLargestContentfulPaint": 277,
+                  "observedLargestContentfulPaintTs": 22736144354,
+                  "observedLargestContentfulPaintAllFrames": 277,
+                  "observedLargestContentfulPaintAllFramesTs": 22736144354,
+                  "observedTraceEnd": 2667,
+                  "observedTraceEndTs": 22738533807,
+                  "observedLoad": 332,
+                  "observedLoadTs": 22736199138,
                   "observedDomContentLoaded": 1,
-                  "observedDomContentLoadedTs": 21195086609,
+                  "observedDomContentLoadedTs": 22735867706,
                   "observedCumulativeLayoutShift": 0.3740848999023437,
                   "observedCumulativeLayoutShiftMainFrame": 0.3740848999023437,
                   "observedTotalCumulativeLayoutShift": 0.3740848999023437,
-                  "observedFirstVisualChange": 262,
-                  "observedFirstVisualChangeTs": 21195347918,
-                  "observedLastVisualChange": 507,
-                  "observedLastVisualChangeTs": 21195592918,
-                  "observedSpeedIndex": 455,
-                  "observedSpeedIndexTs": 21195540764
+                  "observedFirstVisualChange": 179,
+                  "observedFirstVisualChangeTs": 22736046188,
+                  "observedLastVisualChange": 396,
+                  "observedLastVisualChangeTs": 22736263188,
+                  "observedSpeedIndex": 362,
+                  "observedSpeedIndexTs": 22736229166
                 },
                 {
                   "lcpInvalidated": false
@@ -1141,18 +1157,18 @@
                   "numStylesheets": 2,
                   "numFonts": 2,
                   "numTasks": 599,
-                  "numTasksOver10ms": 10,
-                  "numTasksOver25ms": 4,
+                  "numTasksOver10ms": 6,
+                  "numTasksOver25ms": 3,
                   "numTasksOver50ms": 2,
                   "numTasksOver100ms": 0,
                   "numTasksOver500ms": 0,
-                  "rtt": 2.01,
-                  "throughput": 274953895.492064,
-                  "maxRtt": 6.125,
-                  "maxServerLatency": 15.863999999999999,
-                  "totalByteWeight": 1969417,
-                  "totalTaskTime": 372.28099999999927,
-                  "mainDocumentTransferSize": 5365
+                  "rtt": 2.0300000000000002,
+                  "throughput": 260442165.47649544,
+                  "maxRtt": 5.928999999999999,
+                  "maxServerLatency": 18.143,
+                  "totalByteWeight": 1968841,
+                  "totalTaskTime": 270.52299999999923,
+                  "mainDocumentTransferSize": 5445
                 }
               ]
             }
@@ -1199,10 +1215,10 @@
     "summary": {
       "404": "A+",
       "cookiesGrade": "B",
-      "cookiesCount": 1,
+      "cookiesCount": 2,
       "trackersGrade": "C",
       "trackersCount": 7,
-      "lighthouse_performance": 0.49,
+      "lighthouse_performance": 0.5,
       "lighthouse_performanceGrade": "D",
       "lighthouse_accessibility": 0.93,
       "lighthouse_accessibilityGrade": "A",
@@ -1317,25 +1333,25 @@
         },
         {
           "type": "unknown",
-          "url": "https://cdn.tarteaucitron.io/css/tarteaucitron.min.css?v=1.37.0"
+          "url": "https://cdn.tarteaucitron.io/css/tarteaucitron.min.css?v=1.38.0"
         },
         {
           "type": "unknown",
-          "url": "https://cdn.tarteaucitron.io/lang/tarteaucitron.fr.min.js?v=1.37.0"
+          "url": "https://cdn.tarteaucitron.io/lang/tarteaucitron.fr.min.js?v=1.38.0"
         },
         {
           "type": "unknown",
-          "url": "https://cdn.tarteaucitron.io/tarteaucitron.services.min.js?v=1.37.0"
+          "url": "https://cdn.tarteaucitron.io/tarteaucitron.services.min.js?v=1.38.0"
         }
       ],
       "cookies": [
         {
           "name": "__cf_bm",
-          "value": "PqMH1qNU6xZoI0ucKyh1.D4aWSHLLlA28AH5msSOHPw-1794713677.3611925-1.0.1.1-LZ.0zk4L.5CBBsz7ja.A7QFQAeoAc12bqzlnJRBB2OvOx.vXPxtJ5XvkYbRNoIJ46skihODIagHU16fvAt1myXCjlruFt3y1IkkTRL0OmMd0qvPPyiQJUC75OiAIoKw5",
+          "value": "MtTACjjnr3h.vyCG5pVE1Bswb0v2L51qrla0VHCmF4I-1795926323.674006-1.0.1.1-lPSFk1UEMwvfiCRaZGAqoCv7v5l8nAHRCJpb..QLu44_FM2ges9d9XCMm9KMxxtwN0yZ7RCx2TrNbpkWrFuGNHgMj7sciXc5oeENDez4HxTowftfGxYVWhdwTbbTYT4T",
           "domain": ".selecdepol.fr",
           "path": "/",
-          "expires": 1794715477.391973,
-          "size": 206,
+          "expires": 1795928123.689837,
+          "size": 205,
           "httpOnly": true,
           "secure": true,
           "session": false,
@@ -1349,28 +1365,28 @@
       "headers": {
         "cache-control": "max-age=10800, public",
         "cf-cache-status": "DYNAMIC",
-        "cf-ray": "a5ab337b0b81dd76-PDX",
+        "cf-ray": "a61ed9206c0c01b7-CDG",
         "content-encoding": "gzip",
         "content-language": "fr",
         "content-type": "text/html; charset=UTF-8",
-        "date": "Sun, 15 Nov 2026 03:34:36 GMT",
+        "date": "Sun, 29 Nov 2026 04:25:23 GMT",
         "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
-        "last-modified": "Wed, 28 Oct 2026 13:57:12 GMT",
+        "last-modified": "Fri, 27 Nov 2026 18:08:45 GMT",
         "permissions-policy": "geolocation=(self), microphone=(), camera=(), fullscreen=*",
         "server": "cloudflare",
-        "set-cookie": "__cf_bm=Ubserl054fvBDLUA7zaAzg4OE6BsBhTUP49oTKIavDo-1794713676.010674-1.0.1.1-6Xc1dX6E0XVZa7JG_nVoJdWAGaOPeXenrlECSzAsO8.D94Pgbw9Abt_Og.n3CwYUMzijxhv3uDS1tRFtpk4UXJNwm1blOa2cMlv.c5z4SlrexE8B4clegXKVVT5GBdK1; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=selecdepol.fr; Expires=Sun, 15 Nov 2026 04:04:36 GMT",
+        "set-cookie": "__cf_bm=8QCXRSl_jOY3A90z_kJeevmSCZZTcD6Ry0oUjAVNtIo-1795926323.2671309-1.0.1.1-pmBm5wk9Cf6WIQfuxtwYUZkiRJiS4iH.Ec2o3Fc1ogTKaDnENVIyfd45TDwUwFHCrwLoCGVBf51pBCscIoEgNHgeR0tGtTxBgtkl2TS6hTIWlV6UnW_OHAmOPu.uZoLP; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=selecdepol.fr; Expires=Sun, 29 Nov 2026 04:55:23 GMT",
         "strict-transport-security": "max-age=16070400; includeSubDomains; preload",
         "vary": "Cookie",
         "x-content-type-options": "nosniff",
         "x-drupal-cache": "HIT",
-        "x-drupal-dynamic-cache": "MISS",
+        "x-drupal-dynamic-cache": "HIT",
         "x-frame-options": "SAMEORIGIN",
         "x-xss-protection": "1; mode=block"
       },
       "endpoints": [
         {
           "hostname": "selecdepol.fr",
-          "ip": "104.18.14.178",
+          "ip": "104.18.15.178",
           "geoip": {
             "registered_country": {
               "geoname_id": 6252001,
@@ -1565,7 +1581,7 @@
       {
         "requestedUrl": "https://selecdepol.fr/",
         "finalUrl": "https://selecdepol.fr/",
-        "fetchTime": "2026-11-15T03:39:35.001Z",
+        "fetchTime": "2026-11-29T04:28:47.546Z",
         "runWarnings": [],
         "categories": {
           "performance": {
@@ -1576,7 +1592,7 @@
               "snapshot"
             ],
             "id": "performance",
-            "score": 0.65
+            "score": 0.74
           },
           "accessibility": {
             "title": "Accessibility",
@@ -1608,7 +1624,7 @@
               "snapshot"
             ],
             "id": "seo",
-            "score": 0.93
+            "score": 0.86
           },
           "pwa": {
             "title": "PWA",
@@ -1628,53 +1644,53 @@
             "description": "Collects all available metrics.",
             "score": null,
             "scoreDisplayMode": "informative",
-            "numericValue": 5488,
+            "numericValue": 4526,
             "numericUnit": "millisecond",
             "details": {
               "type": "debugdata",
               "items": [
                 {
-                  "firstContentfulPaint": 3211,
-                  "firstMeaningfulPaint": 3211,
-                  "largestContentfulPaint": 5108,
-                  "interactive": 5488,
-                  "speedIndex": 5222,
-                  "totalBlockingTime": 168,
-                  "maxPotentialFID": 380,
-                  "cumulativeLayoutShift": 0.110482234954834,
-                  "cumulativeLayoutShiftMainFrame": 0.110482234954834,
-                  "totalCumulativeLayoutShift": 0.110482234954834,
+                  "firstContentfulPaint": 3005,
+                  "firstMeaningfulPaint": 3005,
+                  "largestContentfulPaint": 5030,
+                  "interactive": 4526,
+                  "speedIndex": 3005,
+                  "totalBlockingTime": 54,
+                  "maxPotentialFID": 157,
+                  "cumulativeLayoutShift": 0.002495686848958333,
+                  "cumulativeLayoutShiftMainFrame": 0.002495686848958333,
+                  "totalCumulativeLayoutShift": 0.002495686848958333,
                   "observedTimeOrigin": 0,
-                  "observedTimeOriginTs": 431038508,
+                  "observedTimeOriginTs": 23053006826,
                   "observedNavigationStart": 0,
-                  "observedNavigationStartTs": 431038508,
-                  "observedFirstPaint": 1656,
-                  "observedFirstPaintTs": 432694987,
-                  "observedFirstContentfulPaint": 1656,
-                  "observedFirstContentfulPaintTs": 432694987,
-                  "observedFirstContentfulPaintAllFrames": 1656,
-                  "observedFirstContentfulPaintAllFramesTs": 432694987,
-                  "observedFirstMeaningfulPaint": 1656,
-                  "observedFirstMeaningfulPaintTs": 432694987,
-                  "observedLargestContentfulPaint": 1707,
-                  "observedLargestContentfulPaintTs": 432745951,
-                  "observedLargestContentfulPaintAllFrames": 1707,
-                  "observedLargestContentfulPaintAllFramesTs": 432745951,
-                  "observedTraceEnd": 4671,
-                  "observedTraceEndTs": 435709031,
-                  "observedLoad": 1906,
-                  "observedLoadTs": 432944482,
-                  "observedDomContentLoaded": 1,
-                  "observedDomContentLoadedTs": 431039912,
-                  "observedCumulativeLayoutShift": 0.110482234954834,
-                  "observedCumulativeLayoutShiftMainFrame": 0.110482234954834,
-                  "observedTotalCumulativeLayoutShift": 0.110482234954834,
-                  "observedFirstVisualChange": 1656,
-                  "observedFirstVisualChangeTs": 432694508,
-                  "observedLastVisualChange": 2313,
-                  "observedLastVisualChangeTs": 433351508,
-                  "observedSpeedIndex": 1708,
-                  "observedSpeedIndexTs": 432746319
+                  "observedNavigationStartTs": 23053006826,
+                  "observedFirstPaint": 230,
+                  "observedFirstPaintTs": 23053236464,
+                  "observedFirstContentfulPaint": 230,
+                  "observedFirstContentfulPaintTs": 23053236464,
+                  "observedFirstContentfulPaintAllFrames": 230,
+                  "observedFirstContentfulPaintAllFramesTs": 23053236464,
+                  "observedFirstMeaningfulPaint": 230,
+                  "observedFirstMeaningfulPaintTs": 23053236464,
+                  "observedLargestContentfulPaint": 291,
+                  "observedLargestContentfulPaintTs": 23053298266,
+                  "observedLargestContentfulPaintAllFrames": 291,
+                  "observedLargestContentfulPaintAllFramesTs": 23053298266,
+                  "observedTraceEnd": 2691,
+                  "observedTraceEndTs": 23055698061,
+                  "observedLoad": 356,
+                  "observedLoadTs": 23053362515,
+                  "observedDomContentLoaded": 0,
+                  "observedDomContentLoadedTs": 23053007305,
+                  "observedCumulativeLayoutShift": 0.002495686848958333,
+                  "observedCumulativeLayoutShiftMainFrame": 0.002495686848958333,
+                  "observedTotalCumulativeLayoutShift": 0.002495686848958333,
+                  "observedFirstVisualChange": 232,
+                  "observedFirstVisualChangeTs": 23053238826,
+                  "observedLastVisualChange": 908,
+                  "observedLastVisualChangeTs": 23053914826,
+                  "observedSpeedIndex": 288,
+                  "observedSpeedIndexTs": 23053294970
                 },
                 {
                   "lcpInvalidated": false
@@ -1692,23 +1708,23 @@
               "type": "debugdata",
               "items": [
                 {
-                  "numRequests": 32,
+                  "numRequests": 33,
                   "numScripts": 9,
                   "numStylesheets": 3,
                   "numFonts": 4,
-                  "numTasks": 807,
-                  "numTasksOver10ms": 4,
+                  "numTasks": 785,
+                  "numTasksOver10ms": 5,
                   "numTasksOver25ms": 2,
                   "numTasksOver50ms": 1,
-                  "numTasksOver100ms": 1,
+                  "numTasksOver100ms": 0,
                   "numTasksOver500ms": 0,
-                  "rtt": 5.575,
-                  "throughput": 17656215.437626295,
-                  "maxRtt": 154.953,
-                  "maxServerLatency": 308.186,
-                  "totalByteWeight": 687100,
-                  "totalTaskTime": 373.44199999999944,
-                  "mainDocumentTransferSize": 7012
+                  "rtt": 6.239,
+                  "throughput": 121355737.59229799,
+                  "maxRtt": 6.881,
+                  "maxServerLatency": 10.383,
+                  "totalByteWeight": 687661,
+                  "totalTaskTime": 296.2069999999988,
+                  "mainDocumentTransferSize": 7186
                 }
               ]
             }
@@ -1758,13 +1774,13 @@
       "cookiesCount": 1,
       "trackersGrade": "C",
       "trackersCount": 5,
-      "lighthouse_performance": 0.65,
-      "lighthouse_performanceGrade": "C",
+      "lighthouse_performance": 0.74,
+      "lighthouse_performanceGrade": "B",
       "lighthouse_accessibility": 0.99,
       "lighthouse_accessibilityGrade": "A",
       "lighthouse_best-practices": 0.83,
       "lighthouse_best-practicesGrade": "B",
-      "lighthouse_seo": 0.93,
+      "lighthouse_seo": 0.86,
       "lighthouse_seoGrade": "A",
       "lighthouse_pwa": 0.2,
       "lighthouse_pwaGrade": "E",
@@ -3737,15 +3753,15 @@
         },
         {
           "type": "unknown",
-          "url": "https://cdn.tarteaucitron.io/css/tarteaucitron.min.css?v=1.37.0"
+          "url": "https://cdn.tarteaucitron.io/css/tarteaucitron.min.css?v=1.38.0"
         },
         {
           "type": "unknown",
-          "url": "https://cdn.tarteaucitron.io/lang/tarteaucitron.fr.min.js?v=1.37.0"
+          "url": "https://cdn.tarteaucitron.io/lang/tarteaucitron.fr.min.js?v=1.38.0"
         },
         {
           "type": "unknown",
-          "url": "https://cdn.tarteaucitron.io/tarteaucitron.services.min.js?v=1.37.0"
+          "url": "https://cdn.tarteaucitron.io/tarteaucitron.services.min.js?v=1.38.0"
         },
         {
           "type": "unknown",
@@ -3755,11 +3771,11 @@
       "cookies": [
         {
           "name": "__cf_bm",
-          "value": "oMNjC7in3QozaCc4uFQIPPDEq7CYZE3UfCx2xybdqCI-1795322198.937924-1.0.1.1-ZAabh470ioqLdPvHd2qx5JfnKbjy1AsTg3rLCtOWzV9834N9EbYNz_dbMldkFxJKcsMHjxxlXjVwbhF1U3kX3x7hqj0EuWij3l6Ii6ISz3CENxIpXUaQ2Ba8b8BOYM6n",
+          "value": ".u.Jm0lWGHQ1tN9fAl..6yO1TtXCFMm_80LXOWUZ2xk-1795928874.0741887-1.0.1.1-0Q.u31jkyawAE0o5DRD63JPcb3VmPzbsgV8KDNsiugVhV65uYsaPy4I_BAi.A.8t6PoTe6TmTKDL9VfVw80VFYsqLNd4pG4jsKmT83rJf7tsqLj7WD4EPhxkgTE6Iiw2",
           "domain": ".ademe.fr",
           "path": "/",
-          "expires": 1795323998.960256,
-          "size": 205,
+          "expires": 1795930674.08395,
+          "size": 206,
           "httpOnly": true,
           "secure": true,
           "session": false,
@@ -3772,20 +3788,20 @@
       ],
       "headers": {
         "cf-cache-status": "DYNAMIC",
-        "cf-ray": "a5e53bf42cc5c702-CDG",
+        "cf-ray": "a61f175babc3d09a-CDG",
         "content-encoding": "gzip",
         "content-type": "text/html; charset=UTF-8",
-        "date": "Sun, 22 Nov 2026 04:36:38 GMT",
+        "date": "Sun, 29 Nov 2026 05:07:53 GMT",
         "link": "<https://lesgenerateurs.ademe.fr/wp-json/>; rel=\"https://api.w.org/\", <https://lesgenerateurs.ademe.fr/wp-json/wp/v2/pages/502>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\", <https://lesgenerateurs.ademe.fr/>; rel=shortlink",
         "server": "cloudflare",
-        "set-cookie": "__cf_bm=L4cg4NqFLaE3S7NcOZ3pNMPlv9DqjSx5D01Q5NSQbpQ-1795322197.1425283-1.0.1.1-Q41cCadbuUaYfZfumXNDtp3WuaBSSqYul96TFd5TKl6xO.V1fc33wyyR3poXPP4lY.hjDe7H1ms6Sy.yibTz6f46jCIUfXh24gv_.nV1M3hq6GcgfH51gQ3dwOVnFZpy; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=ademe.fr; Expires=Sun, 22 Nov 2026 05:06:38 GMT",
+        "set-cookie": "__cf_bm=PGfVJ6hcOYAB2Uw5tDJowljRF7RTKqpLSI9vo3s4E80-1795928872.265323-1.0.1.1-eFWicVLjI6WtBuO3awGIdbjZVDNeJ1ivdDOUSNvD1BZcXIOmAFhDlwbhWzhLxJ.BTHkRVFrvwxFekljZJ6aOn7G2KowTHAE_WI1UNgcRPCxc6dcynxFYjDKB8yIS41Ru; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=ademe.fr; Expires=Sun, 29 Nov 2026 05:37:53 GMT",
         "vary": "User-Agent,Accept-Encoding,Referer",
         "x-powered-by": "PleskLin"
       },
       "endpoints": [
         {
           "hostname": "lesgenerateurs.ademe.fr",
-          "ip": "104.18.0.202",
+          "ip": "104.18.1.202",
           "geoip": {
             "registered_country": {
               "geoname_id": 6252001,
@@ -3901,7 +3917,7 @@
         },
         {
           "hostname": "www.googletagmanager.com",
-          "ip": "172.217.22.72",
+          "ip": "172.217.22.104",
           "geoip": {
             "continent": {
               "code": "NA",
@@ -4074,7 +4090,7 @@
       {
         "requestedUrl": "https://lesgenerateurs.ademe.fr/",
         "finalUrl": "https://lesgenerateurs.ademe.fr/",
-        "fetchTime": "2026-11-22T04:48:12.709Z",
+        "fetchTime": "2026-11-29T05:19:26.216Z",
         "runWarnings": [],
         "categories": {
           "performance": {
@@ -4085,7 +4101,7 @@
               "snapshot"
             ],
             "id": "performance",
-            "score": 0.62
+            "score": 0.6
           },
           "accessibility": {
             "title": "Accessibility",
@@ -4137,53 +4153,53 @@
             "description": "Collects all available metrics.",
             "score": null,
             "scoreDisplayMode": "informative",
-            "numericValue": 7951,
+            "numericValue": 8058,
             "numericUnit": "millisecond",
             "details": {
               "type": "debugdata",
               "items": [
                 {
-                  "firstContentfulPaint": 2415,
-                  "firstMeaningfulPaint": 2849,
-                  "largestContentfulPaint": 6180,
-                  "interactive": 7951,
-                  "speedIndex": 6429,
-                  "totalBlockingTime": 140,
-                  "maxPotentialFID": 184,
+                  "firstContentfulPaint": 2506,
+                  "firstMeaningfulPaint": 2903,
+                  "largestContentfulPaint": 6280,
+                  "interactive": 8058,
+                  "speedIndex": 6586,
+                  "totalBlockingTime": 181,
+                  "maxPotentialFID": 179,
                   "cumulativeLayoutShift": 0,
                   "cumulativeLayoutShiftMainFrame": 0,
                   "totalCumulativeLayoutShift": 0,
                   "observedTimeOrigin": 0,
-                  "observedTimeOriginTs": 24473056642,
+                  "observedTimeOriginTs": 26091510803,
                   "observedNavigationStart": 0,
-                  "observedNavigationStartTs": 24473056642,
-                  "observedFirstPaint": 1906,
-                  "observedFirstPaintTs": 24474962579,
-                  "observedFirstContentfulPaint": 1906,
-                  "observedFirstContentfulPaintTs": 24474962579,
-                  "observedFirstContentfulPaintAllFrames": 1906,
-                  "observedFirstContentfulPaintAllFramesTs": 24474962579,
-                  "observedFirstMeaningfulPaint": 1939,
-                  "observedFirstMeaningfulPaintTs": 24474995496,
-                  "observedLargestContentfulPaint": 1906,
-                  "observedLargestContentfulPaintTs": 24474962579,
-                  "observedLargestContentfulPaintAllFrames": 1906,
-                  "observedLargestContentfulPaintAllFramesTs": 24474962579,
-                  "observedTraceEnd": 4364,
-                  "observedTraceEndTs": 24477420563,
-                  "observedLoad": 2027,
-                  "observedLoadTs": 24475083311,
+                  "observedNavigationStartTs": 26091510803,
+                  "observedFirstPaint": 1931,
+                  "observedFirstPaintTs": 26093441543,
+                  "observedFirstContentfulPaint": 1931,
+                  "observedFirstContentfulPaintTs": 26093441543,
+                  "observedFirstContentfulPaintAllFrames": 1931,
+                  "observedFirstContentfulPaintAllFramesTs": 26093441543,
+                  "observedFirstMeaningfulPaint": 1956,
+                  "observedFirstMeaningfulPaintTs": 26093467203,
+                  "observedLargestContentfulPaint": 1931,
+                  "observedLargestContentfulPaintTs": 26093441543,
+                  "observedLargestContentfulPaintAllFrames": 1931,
+                  "observedLargestContentfulPaintAllFramesTs": 26093441543,
+                  "observedTraceEnd": 4415,
+                  "observedTraceEndTs": 26095926015,
+                  "observedLoad": 2077,
+                  "observedLoadTs": 26093588234,
                   "observedDomContentLoaded": 1,
-                  "observedDomContentLoadedTs": 24473057364,
+                  "observedDomContentLoadedTs": 26091511607,
                   "observedCumulativeLayoutShift": 0,
                   "observedCumulativeLayoutShiftMainFrame": 0,
                   "observedTotalCumulativeLayoutShift": 0,
-                  "observedFirstVisualChange": 1906,
-                  "observedFirstVisualChangeTs": 24474962642,
-                  "observedLastVisualChange": 2137,
-                  "observedLastVisualChangeTs": 24475193642,
-                  "observedSpeedIndex": 2027,
-                  "observedSpeedIndexTs": 24475083877
+                  "observedFirstVisualChange": 1931,
+                  "observedFirstVisualChangeTs": 26093441803,
+                  "observedLastVisualChange": 2183,
+                  "observedLastVisualChangeTs": 26093693803,
+                  "observedSpeedIndex": 2062,
+                  "observedSpeedIndexTs": 26093573014
                 },
                 {
                   "lcpInvalidated": false
@@ -4205,19 +4221,19 @@
                   "numScripts": 12,
                   "numStylesheets": 2,
                   "numFonts": 2,
-                  "numTasks": 821,
+                  "numTasks": 817,
                   "numTasksOver10ms": 12,
-                  "numTasksOver25ms": 3,
+                  "numTasksOver25ms": 4,
                   "numTasksOver50ms": 1,
                   "numTasksOver100ms": 0,
                   "numTasksOver500ms": 0,
-                  "rtt": 1.7719999999999998,
-                  "throughput": 173379295.61154106,
-                  "maxRtt": 9.346,
-                  "maxServerLatency": 124.199,
-                  "totalByteWeight": 1626258,
-                  "totalTaskTime": 448.32999999999936,
-                  "mainDocumentTransferSize": 15820
+                  "rtt": 1.941,
+                  "throughput": 161376090.0947496,
+                  "maxRtt": 10.885,
+                  "maxServerLatency": 124.12800000000001,
+                  "totalByteWeight": 1626523,
+                  "totalTaskTime": 496.62599999999946,
+                  "mainDocumentTransferSize": 15834
                 }
               ]
             }
@@ -4263,7 +4279,7 @@
       "cookiesCount": 1,
       "trackersGrade": "F",
       "trackersCount": 18,
-      "lighthouse_performance": 0.62,
+      "lighthouse_performance": 0.6,
       "lighthouse_performanceGrade": "C",
       "lighthouse_accessibility": 0.93,
       "lighthouse_accessibilityGrade": "A",
@@ -6015,15 +6031,15 @@
         },
         {
           "type": "unknown",
-          "url": "https://cdn.tarteaucitron.io/css/tarteaucitron.min.css?v=1.37.0"
+          "url": "https://cdn.tarteaucitron.io/css/tarteaucitron.min.css?v=1.38.0"
         },
         {
           "type": "unknown",
-          "url": "https://cdn.tarteaucitron.io/lang/tarteaucitron.fr.min.js?v=1.37.0"
+          "url": "https://cdn.tarteaucitron.io/lang/tarteaucitron.fr.min.js?v=1.38.0"
         },
         {
           "type": "unknown",
-          "url": "https://cdn.tarteaucitron.io/tarteaucitron.services.min.js?v=1.37.0"
+          "url": "https://cdn.tarteaucitron.io/tarteaucitron.services.min.js?v=1.38.0"
         },
         {
           "type": "unknown",
@@ -6033,11 +6049,11 @@
       "cookies": [
         {
           "name": "cf_clearance",
-          "value": "CpmfoSLvJcgVkp4LT-7r66QSINX4ob6u2l0_K7hAzAP1xCzVOC_pBgCLAD8xUXgYIVpAL65k9C-6PLm9zOwV2ui8sHShP7j1r5WpsPX2836qJV808Tkb1mOHEYiwXaoiccanRk9dHVoWdsh1kB0LTKXHEJlOSCCYLBd7Rp8-iLJPGmn6XpZ84HmutzRe_qZCaPbDwhLY2oNeKcl-9tZTFpUDc_nDij9_paveP81B6OY4ckNvmN0ikQpjPkTS07Pj7kZ0lKkM6O9ezATdRpKA1w4za5hWdLAvtlbXxN_9F6VLwMxrkWoaQpAke7Iy63ySY4o8gqYGolIwUtSVotMT8oXqtYxJrgJ56RWC3lalABQEbpFYOU1J6I6v2qQWAeygsp6L4jPTSW5iU2Ol_rEeemaSo3QXS1O6zPS-LWA5mJ2RRfeCBF-HsGN6LKOxzgU_5ZAMy3WA6EdSaY0WSEC3r1wXs6lt07Vg92o9Z_dFj1DOZhECJZ6NlBgd9NZ4CmFNbBzLDFxNjlYQq1FDVQvkTGpDrXEgngBhg5sPBh6NpJa-H_XZ4IDSEhCQgSaOZC1_y6JOdagB0Z7hVDYBtWpsS6qiYj6tdaq58m4FxhdbxfKFyc-rHZbiOgf49B9di9hU7GbvPC4n33zNqoveHdFz_rNjOWo96agF-ahWcmA2LqhnoCHciZ8",
+          "value": "CnRG4TdrltnLUZI2Qcp9-e4hhX18YyfVQyYBrlvqCOgeqJHgWMaiRcSebSFm7XQr4xg6pE390ZP9VStwVEXE24mP6QgdujPjIKF4IDBRppYkc-1rmDYxsrLhtfZDvG2Lu2fu4aZxdhfsoRzHRRlaWWxPto5FwCwYljoMEwCyK-sobzk7RZcgkQqxu5jIurIp017eGGCprFCp3w9zupAPfcyskl_SAb28EBCWUWTvQhz6mznwRl_NHEKVfyDDXlncohh89sEnpD1dQNIFec_IGvI5zJWrSLIrr6resSNu2yu19XbBgDb2oj5XfehAvg8UYAe0hirJ43yzYFcyW7LO79ppx7NUe-OSpFoiD1TKQuc6VdLpTn11WdtQA5RDFudmWigHQ_2Awc_rQ1V9sPPLuBNeDYJqysVN-uqvdOp_IpAtikduYkkb0fvwECQbJdchU5sNnBTJPMGoby3-iPQlChwty4qjHVtinCim5qTe7A9XilxcV1sBKrC9kjGfYnPjqcK_UYeKbwMXJq3RvxSvLIwOG6pE_JFlQivgLFU63h2ebirh2Fr6qeJO0WGFu0iI0Cf-HAAbEH2PlMPAGFVh5BnR_N5RT-ELMYsefFkvakdd-kF4tt9gD8cDCw03lqP-RDzzbqo3hj9i_vikyqgfyo-zoxO5e19ZsYBzo5eS3Sgx8NuP-k-pQH47l-utwbfhedA6z0bgilhD-kwwSF-qOV53WhVhkvQhpuz2iL7uFVBqJuHJRRzciw",
           "domain": ".ademe.fr",
           "path": "/",
-          "expires": 1826250880.066282,
-          "size": 703,
+          "expires": 1827466367.136936,
+          "size": 770,
           "httpOnly": true,
           "secure": true,
           "session": false,
@@ -6049,10 +6065,10 @@
         },
         {
           "name": "XSRF-TOKEN",
-          "value": "eyJpdiI6ImlkeU1zOXFUZVRMUEo4cW9pR28wSmc9PSIsInZhbHVlIjoiU3BZeVloY2FqeWFod2xsWmppVG1qS3lxOVNwS2kwZXZUeXdwU3V0TzhZSHpKaURsNUVWcEgvdWFTa1M4dHVlalJXWlBQVnkvQjZ3SS9PNS9lSTVWS1poMUFHTFp6SjZQVmRMMTg1aWs1KzVpVzJpbm13RUxQTnBCeXRTT05XT08iLCJtYWMiOiJlYjg1NDUyZGVkYjYzZDYwODQ0NmFkNWY3MzdjYmJmMjkyN2Q1ZGMyNjkxYzA4YWE1MWMwNTBjMGE1MjgxNTRiIiwidGFnIjoiIn0%3D",
+          "value": "eyJpdiI6IndKenA3TG1lZ0pYRUhtazhIc2tWU2c9PSIsInZhbHVlIjoicEd6emh3aUxYWnF6NVdlMDNmWThYMnUvVTJUZ0RNK1RGL2F2Vjk0TnVEZFJreU5rRjNQd1pGeVR3SzR0TFVFSFpMM05WQS9FL0NnZ2UrK1BkbzE1OGtGY09RVnBSd0RIb0grV2FFcStTOTU1R0ZodmlPWnpCa01CYW16WExreCsiLCJtYWMiOiIyMDc4ZDcyYWRiOWM5NGFlMWZhZjQzZGY5NTQ2NDRkMDU1OWY2OGM5ZThhOGM2YzFmMDQ1NzZkNmZmYjY5M2VkIiwidGFnIjoiIn0%3D",
           "domain": "evenementresponsable.ademe.fr",
           "path": "/",
-          "expires": 1794722079.250132,
+          "expires": 1795937566.801765,
           "size": 352,
           "httpOnly": false,
           "secure": true,
@@ -6064,10 +6080,10 @@
         },
         {
           "name": "laravel_session",
-          "value": "eyJpdiI6Ii92ZnUwcVRaNUxDbGo0YklNN29lWkE9PSIsInZhbHVlIjoiR1VScWx3QnFDUG12a3hDS2lSQTNMTUE3Z0RNV2lDRzJFM1VZeXFFcWtqYnBjRCs5K2YzS1o0SldiOVA4L2VMY3ZFYlJ6czE0VG13YmlSM1N3aTJnVDhHQVBvbDdNMEdQUzNDSlFhRFVvWVh2ZmdhOEFubEdDZjVXbWRBSHd0cisiLCJtYWMiOiJhODlkZTk5NWE3YThlNjc1MjgxZDFiOTg5MjdiMjllZmFjOTM3NDQ2MzVjMjI5ZDMxYmRiMDFlNGU3MzIwMDNlIiwidGFnIjoiIn0%3D",
+          "value": "eyJpdiI6IkZPaG5kcVppMFdCaHBHYkRZLzk3OFE9PSIsInZhbHVlIjoiVkpVUjcxSE5WckE2OE5ZVnUyNm5FREdhUzRyRFFoUUZjT2w2UTBTZ1U3STFBYVR0czB6eXVuWTRHM3JQbFFHNVBzNm1zaEVibDZIV2hNRzhSOFhqdm9mZGFRQjZPM3FFWHRYKzRyUDk0OW5OZVBjdDhFeHV2ZHhORWphZDg4WDciLCJtYWMiOiI5ZDMyZmNiZTFhMjhhMTlmZjc0YmZhZjFlOWY1NGUzNmQxNzI4YjEyZGRkNTIwNzA2N2ZiYjkyMGNkOGY4ZmFjIiwidGFnIjoiIn0%3D",
           "domain": "evenementresponsable.ademe.fr",
           "path": "/",
-          "expires": 1794722079.250291,
+          "expires": 1795937566.802223,
           "size": 357,
           "httpOnly": true,
           "secure": true,
@@ -6079,11 +6095,11 @@
         },
         {
           "name": "__cf_bm",
-          "value": "dHTydVZPfa7L9uMhMDvIZ68yUOWzfxDxAzjdtQ4_Cjc-1794714880.055641-1.0.1.1-Bz6Zco7.naT8u.769LpinOGwtkMOUiu9hX7KBx5hj02_ysefNUroizPYR_aUDTVHJAPAg5kVLkvtq8l8Zw2gMTjZaxnkUpTiXNRIHjTtYpmS.9dCUBVnetjN.O7n24Le",
+          "value": "PoPje.fn1qB1Jj.2rY046cYkBkU8EWLHnWRNlV1SRR4-1795930367.1243248-1.0.1.1-avcvlL5oPofOpKh_uuQQgo.DIhpl_WJxLbf99YIALSs5OXOjlw.9awAaNDeNsX.NcmvdgCYHT5rl7CwzRVyigp83lh8pw2ipHD7tYlc_wumPnffVndWBq8N6OwrgAk54",
           "domain": ".ademe.fr",
           "path": "/",
-          "expires": 1794716680.066378,
-          "size": 205,
+          "expires": 1795932167.137087,
+          "size": 206,
           "httpOnly": true,
           "secure": true,
           "session": false,
@@ -6098,20 +6114,20 @@
         "access-control-allow-origin": "*",
         "cache-control": "no-cache, private",
         "cf-cache-status": "DYNAMIC",
-        "cf-ray": "a5ab50d73b9f57cd-IAD",
+        "cf-ray": "a61f3bd81ebb6f11-CDG",
         "content-encoding": "gzip",
         "content-security-policy": "frame-ancestors 'self' prod-adere.direct.prod.ademe-scw.fr evenementresponsable.ademe.fr;",
         "content-type": "text/html; charset=utf-8",
-        "date": "Sun, 15 Nov 2026 03:54:39 GMT",
+        "date": "Sun, 29 Nov 2026 05:32:46 GMT",
         "permissions-policy": "geolocation=(self), microphone=(), camera=(), fullscreen=*",
         "referrer-policy": "strict-origin-when-cross-origin",
         "server": "cloudflare",
-        "set-cookie": "XSRF-TOKEN=eyJpdiI6ImlkeU1zOXFUZVRMUEo4cW9pR28wSmc9PSIsInZhbHVlIjoiU3BZeVloY2FqeWFod2xsWmppVG1qS3lxOVNwS2kwZXZUeXdwU3V0TzhZSHpKaURsNUVWcEgvdWFTa1M4dHVlalJXWlBQVnkvQjZ3SS9PNS9lSTVWS1poMUFHTFp6SjZQVmRMMTg1aWs1KzVpVzJpbm13RUxQTnBCeXRTT05XT08iLCJtYWMiOiJlYjg1NDUyZGVkYjYzZDYwODQ0NmFkNWY3MzdjYmJmMjkyN2Q1ZGMyNjkxYzA4YWE1MWMwNTBjMGE1MjgxNTRiIiwidGFnIjoiIn0%3D; expires=Sun, 15 Nov 2026 05:54:39 GMT; Max-Age=7200; path=/; secure; samesite=lax\nlaravel_session=eyJpdiI6Ii92ZnUwcVRaNUxDbGo0YklNN29lWkE9PSIsInZhbHVlIjoiR1VScWx3QnFDUG12a3hDS2lSQTNMTUE3Z0RNV2lDRzJFM1VZeXFFcWtqYnBjRCs5K2YzS1o0SldiOVA4L2VMY3ZFYlJ6czE0VG13YmlSM1N3aTJnVDhHQVBvbDdNMEdQUzNDSlFhRFVvWVh2ZmdhOEFubEdDZjVXbWRBSHd0cisiLCJtYWMiOiJhODlkZTk5NWE3YThlNjc1MjgxZDFiOTg5MjdiMjllZmFjOTM3NDQ2MzVjMjI5ZDMxYmRiMDFlNGU3MzIwMDNlIiwidGFnIjoiIn0%3D; expires=Sun, 15 Nov 2026 05:54:39 GMT; Max-Age=7200; path=/; secure; httponly; samesite=lax\n__cf_bm=HFR4kF80RCaMjwYCjTZkKwEdZmybReSHiD8Ub.Jyc2k-1794714878.5987556-1.0.1.1-lrPCAGwi6Zp_2iBQlj6WC_Z1u_nMXtPF914SM6xWIfzOzrrWKj8UM.PsHBHR8rpg70fJFRixMxyDc0wnnCxQlsbPkDVLk2EeVvrCnTFibkm22BMxqrVbmrXm9X9m3YEm; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=ademe.fr; Expires=Sun, 15 Nov 2026 04:24:39 GMT",
+        "set-cookie": "XSRF-TOKEN=eyJpdiI6IndKenA3TG1lZ0pYRUhtazhIc2tWU2c9PSIsInZhbHVlIjoicEd6emh3aUxYWnF6NVdlMDNmWThYMnUvVTJUZ0RNK1RGL2F2Vjk0TnVEZFJreU5rRjNQd1pGeVR3SzR0TFVFSFpMM05WQS9FL0NnZ2UrK1BkbzE1OGtGY09RVnBSd0RIb0grV2FFcStTOTU1R0ZodmlPWnpCa01CYW16WExreCsiLCJtYWMiOiIyMDc4ZDcyYWRiOWM5NGFlMWZhZjQzZGY5NTQ2NDRkMDU1OWY2OGM5ZThhOGM2YzFmMDQ1NzZkNmZmYjY5M2VkIiwidGFnIjoiIn0%3D; expires=Sun, 29 Nov 2026 07:32:46 GMT; Max-Age=7200; path=/; secure; samesite=lax\nlaravel_session=eyJpdiI6IkZPaG5kcVppMFdCaHBHYkRZLzk3OFE9PSIsInZhbHVlIjoiVkpVUjcxSE5WckE2OE5ZVnUyNm5FREdhUzRyRFFoUUZjT2w2UTBTZ1U3STFBYVR0czB6eXVuWTRHM3JQbFFHNVBzNm1zaEVibDZIV2hNRzhSOFhqdm9mZGFRQjZPM3FFWHRYKzRyUDk0OW5OZVBjdDhFeHV2ZHhORWphZDg4WDciLCJtYWMiOiI5ZDMyZmNiZTFhMjhhMTlmZjc0YmZhZjFlOWY1NGUzNmQxNzI4YjEyZGRkNTIwNzA2N2ZiYjkyMGNkOGY4ZmFjIiwidGFnIjoiIn0%3D; expires=Sun, 29 Nov 2026 07:32:46 GMT; Max-Age=7200; path=/; secure; httponly; samesite=lax\n__cf_bm=MfNvs2efKAznEvd1JH5s6BH254ZbMg0pTfqBAe32Tdk-1795930366.7343886-1.0.1.1-pmfHMv8QBGs.QyuTU6ZNkQuhwdadqQWdv2W3af1d.m1axaXkG_8b6CP8y2T4X4kQLSM6FeM90PqHvWEPBtl5UWsX8UMXCVRTbgRcWZ1E8.iy9.3Z3fRD8cEUVtURRd6m; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=ademe.fr; Expires=Sun, 29 Nov 2026 06:02:46 GMT",
         "strict-transport-security": "max-age=16070400; includeSubDomains; preload",
         "vary": "Origin",
         "x-content-type-options": "nosniff",
         "x-frame-options": "sameorigin",
-        "x-powered-by": "PHP/8.4.27",
+        "x-powered-by": "PHP/8.4.28",
         "x-xss-protection": "1; mode=block"
       },
       "endpoints": [
@@ -6193,7 +6209,7 @@
         },
         {
           "hostname": "fonts.googleapis.com",
-          "ip": "64.233.180.95",
+          "ip": "142.251.39.106",
           "geoip": {
             "continent": {
               "code": "NA",
@@ -6247,7 +6263,7 @@
         },
         {
           "hostname": "www.googletagmanager.com",
-          "ip": "172.253.122.97",
+          "ip": "172.217.22.104",
           "geoip": {
             "continent": {
               "code": "NA",
@@ -6301,7 +6317,7 @@
         },
         {
           "hostname": "fonts.gstatic.com",
-          "ip": "172.253.122.94",
+          "ip": "172.217.22.99",
           "geoip": {
             "continent": {
               "code": "NA",
@@ -6474,7 +6490,7 @@
       {
         "requestedUrl": "https://evenementresponsable.ademe.fr/",
         "finalUrl": "https://evenementresponsable.ademe.fr/",
-        "fetchTime": "2026-11-15T03:55:49.072Z",
+        "fetchTime": "2026-11-29T05:34:21.614Z",
         "runWarnings": [],
         "categories": {
           "performance": {
@@ -6485,7 +6501,7 @@
               "snapshot"
             ],
             "id": "performance",
-            "score": 0.65
+            "score": 0.72
           },
           "accessibility": {
             "title": "Accessibility",
@@ -6537,53 +6553,53 @@
             "description": "Collects all available metrics.",
             "score": null,
             "scoreDisplayMode": "informative",
-            "numericValue": 5289,
+            "numericValue": 4728,
             "numericUnit": "millisecond",
             "details": {
               "type": "debugdata",
               "items": [
                 {
-                  "firstContentfulPaint": 3111,
-                  "firstMeaningfulPaint": 3111,
-                  "largestContentfulPaint": 5214,
-                  "interactive": 5289,
-                  "speedIndex": 4896,
-                  "totalBlockingTime": 203,
-                  "maxPotentialFID": 455,
-                  "cumulativeLayoutShift": 0.09411170450846355,
-                  "cumulativeLayoutShiftMainFrame": 0.09411170450846355,
-                  "totalCumulativeLayoutShift": 0.09411170450846355,
+                  "firstContentfulPaint": 2873,
+                  "firstMeaningfulPaint": 2873,
+                  "largestContentfulPaint": 5500,
+                  "interactive": 4728,
+                  "speedIndex": 3061,
+                  "totalBlockingTime": 60,
+                  "maxPotentialFID": 92,
+                  "cumulativeLayoutShift": 0.0008915642632378472,
+                  "cumulativeLayoutShiftMainFrame": 0.0008915642632378472,
+                  "totalCumulativeLayoutShift": 0.0008915642632378472,
                   "observedTimeOrigin": 0,
-                  "observedTimeOriginTs": 219364987,
+                  "observedTimeOriginTs": 26986881238,
                   "observedNavigationStart": 0,
-                  "observedNavigationStartTs": 219364987,
-                  "observedFirstPaint": 680,
-                  "observedFirstPaintTs": 220044753,
-                  "observedFirstContentfulPaint": 680,
-                  "observedFirstContentfulPaintTs": 220044753,
-                  "observedFirstContentfulPaintAllFrames": 680,
-                  "observedFirstContentfulPaintAllFramesTs": 220044753,
-                  "observedFirstMeaningfulPaint": 680,
-                  "observedFirstMeaningfulPaintTs": 220044753,
-                  "observedLargestContentfulPaint": 1429,
-                  "observedLargestContentfulPaintTs": 220793742,
-                  "observedLargestContentfulPaintAllFrames": 1429,
-                  "observedLargestContentfulPaintAllFramesTs": 220793742,
-                  "observedTraceEnd": 3822,
-                  "observedTraceEndTs": 223186653,
-                  "observedLoad": 1256,
-                  "observedLoadTs": 220620816,
-                  "observedDomContentLoaded": 1,
-                  "observedDomContentLoadedTs": 219366456,
-                  "observedCumulativeLayoutShift": 0.09411170450846355,
-                  "observedCumulativeLayoutShiftMainFrame": 0.09411170450846355,
-                  "observedTotalCumulativeLayoutShift": 0.09411170450846355,
-                  "observedFirstVisualChange": 680,
-                  "observedFirstVisualChangeTs": 220044987,
-                  "observedLastVisualChange": 1783,
-                  "observedLastVisualChangeTs": 221147987,
-                  "observedSpeedIndex": 1375,
-                  "observedSpeedIndexTs": 220739718
+                  "observedNavigationStartTs": 26986881238,
+                  "observedFirstPaint": 295,
+                  "observedFirstPaintTs": 26987176309,
+                  "observedFirstContentfulPaint": 295,
+                  "observedFirstContentfulPaintTs": 26987176309,
+                  "observedFirstContentfulPaintAllFrames": 295,
+                  "observedFirstContentfulPaintAllFramesTs": 26987176309,
+                  "observedFirstMeaningfulPaint": 295,
+                  "observedFirstMeaningfulPaintTs": 26987176309,
+                  "observedLargestContentfulPaint": 744,
+                  "observedLargestContentfulPaintTs": 26987625212,
+                  "observedLargestContentfulPaintAllFrames": 744,
+                  "observedLargestContentfulPaintAllFramesTs": 26987625212,
+                  "observedTraceEnd": 2739,
+                  "observedTraceEndTs": 26989619855,
+                  "observedLoad": 390,
+                  "observedLoadTs": 26987271239,
+                  "observedDomContentLoaded": 0,
+                  "observedDomContentLoadedTs": 26986881479,
+                  "observedCumulativeLayoutShift": 0.0008915642632378472,
+                  "observedCumulativeLayoutShiftMainFrame": 0.0008915642632378472,
+                  "observedTotalCumulativeLayoutShift": 0.0008915642632378472,
+                  "observedFirstVisualChange": 295,
+                  "observedFirstVisualChangeTs": 26987176238,
+                  "observedLastVisualChange": 744,
+                  "observedLastVisualChangeTs": 26987625238,
+                  "observedSpeedIndex": 487,
+                  "observedSpeedIndexTs": 26987368208
                 },
                 {
                   "lcpInvalidated": false
@@ -6605,19 +6621,19 @@
                   "numScripts": 8,
                   "numStylesheets": 5,
                   "numFonts": 2,
-                  "numTasks": 736,
-                  "numTasksOver10ms": 8,
-                  "numTasksOver25ms": 2,
-                  "numTasksOver50ms": 1,
-                  "numTasksOver100ms": 1,
+                  "numTasks": 706,
+                  "numTasksOver10ms": 7,
+                  "numTasksOver25ms": 3,
+                  "numTasksOver50ms": 0,
+                  "numTasksOver100ms": 0,
                   "numTasksOver500ms": 0,
-                  "rtt": 2.602,
-                  "throughput": 6065034.216283758,
-                  "maxRtt": 91.675,
-                  "maxServerLatency": 94.58,
-                  "totalByteWeight": 521564,
-                  "totalTaskTime": 432.9999999999993,
-                  "mainDocumentTransferSize": 4154
+                  "rtt": 1.995,
+                  "throughput": 34263835.804274224,
+                  "maxRtt": 9.236,
+                  "maxServerLatency": 14.462,
+                  "totalByteWeight": 521504,
+                  "totalTaskTime": 269.18999999999915,
+                  "mainDocumentTransferSize": 4163
                 }
               ]
             }
@@ -6664,8 +6680,8 @@
       "cookiesCount": 4,
       "trackersGrade": "C",
       "trackersCount": 9,
-      "lighthouse_performance": 0.65,
-      "lighthouse_performanceGrade": "C",
+      "lighthouse_performance": 0.72,
+      "lighthouse_performanceGrade": "B",
       "lighthouse_accessibility": 0.95,
       "lighthouse_accessibilityGrade": "A",
       "lighthouse_best-practices": 0.83,
@@ -7507,11 +7523,11 @@
       "cookies": [
         {
           "name": "__cf_bm",
-          "value": "OI6obAotD1QAQkJt96RjgQ9anGhW44aR8EXrLv5Ci9Y-1795324235.628814-1.0.1.1-jcJfNkTiY6Xa0PEauCk8vQo8FJHEa2sWa48GvPIEMk4_kOSd.e4996JBLVxrOZyRXKV1ZYiZD38eaUt.t1KFsDSIEplS09GE_X5npKt2O_dZr1KeyS_N3EelOM48MFQ8",
+          "value": "iNg_kZD2_FidMI6U90TZpAIon5sh4cXUF9DugqAbMI8-1795930888.7514813-1.0.1.1-HnCKPa54QLNX32ytQCM98MkFb1u6.D0aHnvm9IVqGBLdXP7q17n50ZccqjZmkuMySfXJ.76feN2.RIo5OVq6g2t9D4QZyfMrVVEBXMuTL9Sv8btdIKDUyrBy9HdZWmxD",
           "domain": ".ademe.fr",
           "path": "/",
-          "expires": 1795326035.638355,
-          "size": 205,
+          "expires": 1795932688.761966,
+          "size": 206,
           "httpOnly": true,
           "secure": true,
           "session": false,
@@ -7524,13 +7540,13 @@
       ],
       "headers": {
         "cf-cache-status": "DYNAMIC",
-        "cf-ray": "a5e56db6ad5cd110-CDG",
+        "cf-ray": "a61f4894fa9b025b-CDG",
         "content-encoding": "gzip",
         "content-type": "text/html; charset=UTF-8",
-        "date": "Sun, 22 Nov 2026 05:10:35 GMT",
-        "last-modified": "Sat, 21 Nov 2026 23:58:27 GMT",
+        "date": "Sun, 29 Nov 2026 05:41:28 GMT",
+        "last-modified": "Sun, 29 Nov 2026 03:58:04 GMT",
         "server": "cloudflare",
-        "set-cookie": "__cf_bm=TfrTaAn1szdi0l_CgWEqTQRuXwjU1Ztn86TyF4fuaIQ-1795324235.3014374-1.0.1.1-ckGrsjjYxegVDrYjRLD17X3HoO00BU9RfgFI2.yegqXLfnHbJGIZFuIfok0rcjQv.TY06gBmxWmib9TYJEQfAFBWVR66MuEZEPkvge7KwLL7kxSkyQV1IAoVATNyC1_r; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=ademe.fr; Expires=Sun, 22 Nov 2026 05:40:35 GMT",
+        "set-cookie": "__cf_bm=OjStINnSEYQmTpCBpJGS4z_P3KWrtYIPOrqJMg4sF6Q-1795930888.478223-1.0.1.1-07xrldGzmiGmHaX9EikDkpqi8FjjfUICEgDKSZd_oFRYz1B7z9_EWtbil6LcMUIKic5x7ao6wcsrCD9AaxSgILNk5iBnmBuRbGsNJQ053Pu1J69LvO..tEYZGsejiuqs; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=ademe.fr; Expires=Sun, 29 Nov 2026 06:11:28 GMT",
         "vary": "User-Agent,Accept-Encoding,Referer",
         "x-cache-status": "MISS",
         "x-powered-by": "PHP/8.3.37\nPleskLin"
@@ -7565,7 +7581,7 @@
       {
         "requestedUrl": "https://infos.ademe.fr/",
         "finalUrl": "https://infos.ademe.fr/",
-        "fetchTime": "2026-11-22T05:22:20.594Z",
+        "fetchTime": "2026-11-29T05:53:44.138Z",
         "runWarnings": [],
         "categories": {
           "performance": {
@@ -7576,7 +7592,7 @@
               "snapshot"
             ],
             "id": "performance",
-            "score": 0.99
+            "score": 0.93
           },
           "accessibility": {
             "title": "Accessibility",
@@ -7608,7 +7624,7 @@
               "snapshot"
             ],
             "id": "seo",
-            "score": 1
+            "score": 0.98
           },
           "pwa": {
             "title": "PWA",
@@ -7628,53 +7644,53 @@
             "description": "Collects all available metrics.",
             "score": null,
             "scoreDisplayMode": "informative",
-            "numericValue": 2028,
+            "numericValue": 1991,
             "numericUnit": "millisecond",
             "details": {
               "type": "debugdata",
               "items": [
                 {
-                  "firstContentfulPaint": 1364,
-                  "firstMeaningfulPaint": 1364,
-                  "largestContentfulPaint": 2114,
-                  "interactive": 2028,
-                  "speedIndex": 1364,
-                  "totalBlockingTime": 45,
-                  "maxPotentialFID": 139,
-                  "cumulativeLayoutShift": 0.01505754089355469,
-                  "cumulativeLayoutShiftMainFrame": 0.01505754089355469,
-                  "totalCumulativeLayoutShift": 0.01505754089355469,
+                  "firstContentfulPaint": 964,
+                  "firstMeaningfulPaint": 979,
+                  "largestContentfulPaint": 2486,
+                  "interactive": 1991,
+                  "speedIndex": 1087,
+                  "totalBlockingTime": 28,
+                  "maxPotentialFID": 105,
+                  "cumulativeLayoutShift": 0.16312839073605007,
+                  "cumulativeLayoutShiftMainFrame": 0.16312839073605007,
+                  "totalCumulativeLayoutShift": 0.16312839073605007,
                   "observedTimeOrigin": 0,
-                  "observedTimeOriginTs": 26520942494,
+                  "observedTimeOriginTs": 28149413342,
                   "observedNavigationStart": 0,
-                  "observedNavigationStartTs": 26520942494,
-                  "observedFirstPaint": 186,
-                  "observedFirstPaintTs": 26521128114,
-                  "observedFirstContentfulPaint": 186,
-                  "observedFirstContentfulPaintTs": 26521128114,
-                  "observedFirstContentfulPaintAllFrames": 186,
-                  "observedFirstContentfulPaintAllFramesTs": 26521128114,
-                  "observedFirstMeaningfulPaint": 186,
-                  "observedFirstMeaningfulPaintTs": 26521128114,
-                  "observedLargestContentfulPaint": 186,
-                  "observedLargestContentfulPaintTs": 26521128114,
-                  "observedLargestContentfulPaintAllFrames": 186,
-                  "observedLargestContentfulPaintAllFramesTs": 26521128114,
-                  "observedTraceEnd": 2775,
-                  "observedTraceEndTs": 26523717218,
-                  "observedLoad": 316,
-                  "observedLoadTs": 26521258471,
+                  "observedNavigationStartTs": 28149413342,
+                  "observedFirstPaint": 147,
+                  "observedFirstPaintTs": 28149560429,
+                  "observedFirstContentfulPaint": 147,
+                  "observedFirstContentfulPaintTs": 28149560429,
+                  "observedFirstContentfulPaintAllFrames": 147,
+                  "observedFirstContentfulPaintAllFramesTs": 28149560429,
+                  "observedFirstMeaningfulPaint": 147,
+                  "observedFirstMeaningfulPaintTs": 28149560429,
+                  "observedLargestContentfulPaint": 300,
+                  "observedLargestContentfulPaintTs": 28149713026,
+                  "observedLargestContentfulPaintAllFrames": 300,
+                  "observedLargestContentfulPaintAllFramesTs": 28149713026,
+                  "observedTraceEnd": 2802,
+                  "observedTraceEndTs": 28152215764,
+                  "observedLoad": 355,
+                  "observedLoadTs": 28149767978,
                   "observedDomContentLoaded": 0,
-                  "observedDomContentLoadedTs": 26520942907,
-                  "observedCumulativeLayoutShift": 0.01505754089355469,
-                  "observedCumulativeLayoutShiftMainFrame": 0.01505754089355469,
-                  "observedTotalCumulativeLayoutShift": 0.01505754089355469,
-                  "observedFirstVisualChange": 186,
-                  "observedFirstVisualChangeTs": 26521128494,
-                  "observedLastVisualChange": 331,
-                  "observedLastVisualChangeTs": 26521273494,
-                  "observedSpeedIndex": 209,
-                  "observedSpeedIndexTs": 26521151429
+                  "observedDomContentLoadedTs": 28149413746,
+                  "observedCumulativeLayoutShift": 0.16312839073605007,
+                  "observedCumulativeLayoutShiftMainFrame": 0.16312839073605007,
+                  "observedTotalCumulativeLayoutShift": 0.16312839073605007,
+                  "observedFirstVisualChange": 147,
+                  "observedFirstVisualChangeTs": 28149560342,
+                  "observedLastVisualChange": 322,
+                  "observedLastVisualChangeTs": 28149735342,
+                  "observedSpeedIndex": 235,
+                  "observedSpeedIndexTs": 28149648008
                 },
                 {
                   "lcpInvalidated": false
@@ -7692,23 +7708,23 @@
               "type": "debugdata",
               "items": [
                 {
-                  "numRequests": 25,
+                  "numRequests": 26,
                   "numScripts": 3,
                   "numStylesheets": 1,
                   "numFonts": 3,
-                  "numTasks": 735,
+                  "numTasks": 767,
                   "numTasksOver10ms": 4,
-                  "numTasksOver25ms": 2,
+                  "numTasksOver25ms": 1,
                   "numTasksOver50ms": 1,
                   "numTasksOver100ms": 0,
                   "numTasksOver500ms": 0,
-                  "rtt": 0.6638000000000001,
-                  "throughput": 113126829.39669032,
-                  "maxRtt": 0.6638000000000001,
-                  "maxServerLatency": 14.004199999999999,
-                  "totalByteWeight": 277725,
-                  "totalTaskTime": 249.09699999999924,
-                  "mainDocumentTransferSize": 19950
+                  "rtt": 0.245,
+                  "throughput": 185122143.05008748,
+                  "maxRtt": 0.245,
+                  "maxServerLatency": 11.355,
+                  "totalByteWeight": 377068,
+                  "totalTaskTime": 225.98599999999988,
+                  "mainDocumentTransferSize": 19989
                 }
               ]
             }
@@ -7754,13 +7770,13 @@
       "cookiesCount": 1,
       "trackersGrade": "A",
       "trackersCount": 0,
-      "lighthouse_performance": 0.99,
+      "lighthouse_performance": 0.93,
       "lighthouse_performanceGrade": "A",
       "lighthouse_accessibility": 1,
       "lighthouse_accessibilityGrade": "A",
       "lighthouse_best-practices": 0.92,
       "lighthouse_best-practicesGrade": "A",
-      "lighthouse_seo": 1,
+      "lighthouse_seo": 0.98,
       "lighthouse_seoGrade": "A",
       "lighthouse_pwa": 0.3,
       "lighthouse_pwaGrade": "E",
@@ -11646,7 +11662,122 @@
     }
   },
   {
-    "404": null,
+    "404": [
+      {
+        "url": {
+          "protocol": "https:",
+          "slashes": true,
+          "auth": null,
+          "host": "filieres-rep.ademe.fr",
+          "port": null,
+          "hostname": "filieres-rep.ademe.fr",
+          "hash": null,
+          "search": null,
+          "query": null,
+          "pathname": "/emballages/declaration",
+          "path": "/emballages/declaration",
+          "href": "https://filieres-rep.ademe.fr/emballages/declaration"
+        },
+        "link": "https://filieres-rep.ademe.fr/emballages/declaration",
+        "line": "https://filieres-rep.ademe.fr/emballages/declaration",
+        "broken": true
+      },
+      {
+        "url": {
+          "protocol": "https:",
+          "slashes": true,
+          "auth": null,
+          "host": "filieres-rep.ademe.fr",
+          "port": null,
+          "hostname": "filieres-rep.ademe.fr",
+          "hash": null,
+          "search": null,
+          "query": null,
+          "pathname": "/producer-responsibility-organisations",
+          "path": "/producer-responsibility-organisations",
+          "href": "https://filieres-rep.ademe.fr/producer-responsibility-organisations"
+        },
+        "link": "https://filieres-rep.ademe.fr/producer-responsibility-organisations",
+        "line": "https://filieres-rep.ademe.fr/producer-responsibility-organisations",
+        "broken": true
+      },
+      {
+        "url": {
+          "protocol": "https:",
+          "slashes": true,
+          "auth": null,
+          "host": "filieres-rep.ademe.fr",
+          "port": null,
+          "hostname": "filieres-rep.ademe.fr",
+          "hash": null,
+          "search": null,
+          "query": null,
+          "pathname": "/politique-de-protection-des-donnees-personnelles",
+          "path": "/politique-de-protection-des-donnees-personnelles",
+          "href": "https://filieres-rep.ademe.fr/politique-de-protection-des-donnees-personnelles"
+        },
+        "link": "https://filieres-rep.ademe.fr/politique-de-protection-des-donnees-personnelles",
+        "line": "https://filieres-rep.ademe.fr/politique-de-protection-des-donnees-personnelles",
+        "broken": true
+      },
+      {
+        "url": {
+          "protocol": "https:",
+          "slashes": true,
+          "auth": null,
+          "host": "filieres-rep.ademe.fr",
+          "port": null,
+          "hostname": "filieres-rep.ademe.fr",
+          "hash": null,
+          "search": null,
+          "query": null,
+          "pathname": "/cdn-cgi/l/email-protection",
+          "path": "/cdn-cgi/l/email-protection",
+          "href": "https://filieres-rep.ademe.fr/cdn-cgi/l/email-protection"
+        },
+        "link": "https://filieres-rep.ademe.fr/cdn-cgi/l/email-protection",
+        "line": "https://filieres-rep.ademe.fr/cdn-cgi/l/email-protection",
+        "broken": true
+      },
+      {
+        "url": {
+          "protocol": "https:",
+          "slashes": true,
+          "auth": null,
+          "host": "filieres-rep.ademe.fr",
+          "port": null,
+          "hostname": "filieres-rep.ademe.fr",
+          "hash": null,
+          "search": null,
+          "query": null,
+          "pathname": "/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+          "path": "/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+          "href": "https://filieres-rep.ademe.fr/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"
+        },
+        "link": "https://filieres-rep.ademe.fr/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+        "line": "https://filieres-rep.ademe.fr/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+        "broken": true
+      },
+      {
+        "url": {
+          "protocol": "https:",
+          "slashes": true,
+          "auth": null,
+          "host": "filieres-rep.ademe.fr",
+          "port": null,
+          "hostname": "filieres-rep.ademe.fr",
+          "hash": null,
+          "search": null,
+          "query": null,
+          "pathname": "/principe-et-reglementation/fonctionnement-OLD",
+          "path": "/principe-et-reglementation/fonctionnement-OLD",
+          "href": "https://filieres-rep.ademe.fr/principe-et-reglementation/fonctionnement-OLD"
+        },
+        "link": "https://filieres-rep.ademe.fr/principe-et-reglementation/fonctionnement-OLD",
+        "line": "https://filieres-rep.ademe.fr/principe-et-reglementation/fonctionnement-OLD",
+        "broken": true
+      }
+    ],
     "url": "https://filieres-rep.ademe.fr",
     "category": "Drupal",
     "http": null,
@@ -11691,15 +11822,15 @@
         },
         {
           "type": "unknown",
-          "url": "https://cdn.tarteaucitron.io/css/tarteaucitron.min.css?v=1.37.0"
+          "url": "https://cdn.tarteaucitron.io/css/tarteaucitron.min.css?v=1.38.0"
         },
         {
           "type": "unknown",
-          "url": "https://cdn.tarteaucitron.io/lang/tarteaucitron.fr.min.js?v=1.37.0"
+          "url": "https://cdn.tarteaucitron.io/lang/tarteaucitron.fr.min.js?v=1.38.0"
         },
         {
           "type": "unknown",
-          "url": "https://cdn.tarteaucitron.io/tarteaucitron.services.min.js?v=1.37.0"
+          "url": "https://cdn.tarteaucitron.io/tarteaucitron.services.min.js?v=1.38.0"
         },
         {
           "type": "unknown",
@@ -11708,12 +11839,12 @@
       ],
       "cookies": [
         {
-          "name": "__cf_bm",
-          "value": "4Zxgq78sWSsSsW0zbYFJ0IKDpfVemv2EYKcnX.84.VI-1794715372.2864747-1.0.1.1-pWuOCbi8980_B6hmGccq1n2owjLm1ykpPIaXe4uw6o5OHxMVp1MyishNIMG1a7lyGJn2erMUsp90L_3ma60.577Gh11.J1egRcKON4_EMOkvQerNmq154ynzWPz8VCld",
+          "name": "cf_clearance",
+          "value": "CkrjWWTKkC37_0mwOTMuuLyi8g3cLlJ_yRwemx3syZuFX5IqzeNirQsqoS2iW3v9s5ZEUxG5jyWHI1ji4AAWOiMjwmR09_OBWutR-RaTkBqtqEAb_TAVNjC8zext351yhuv0sHckyHosOhoyby40EmrtqHP-vAr8NhmZdhfMWLF1kAvP2u-JDtt9dzLANh1Os_1lslrLrE1utsNESqd8HpChOU-FYOXOO4Gxu2efUEoehim0vns8hefYWTWQ0FjDKrvJYmUB7p-EZr-PHUQXXjkAvE9lV3Nfa1qhiXqVlAtyYi19Hmf9GF9lY3dsm1zo1cOQqxpZxJfut5x3syfANfwDopxS4qj3actWbUtTQu47bm-rMTO9tW9lhhS7MMCtOt-Bnpn32Fz4Fpk4MGlQA6gDHsGfsle5D0jKwE-e0vLCoo2s1jxM0ofmtsTaQbM9OAvBDNgBWF5nNkDLfv_ZamESH7AC-FsuLzYymv-a00XIDUWjBEvocIeBP05jghNIeU7UGuyAmUFjOlj80qNniGoK4Ym2WbWWqptiYAHe5_f7g_j16O_6skgwkG27vq6j0NepfW4",
           "domain": ".ademe.fr",
           "path": "/",
-          "expires": 1794717172.296876,
-          "size": 206,
+          "expires": 1827468372.039434,
+          "size": 595,
           "httpOnly": true,
           "secure": true,
           "session": false,
@@ -11724,12 +11855,12 @@
           "sameParty": false
         },
         {
-          "name": "cf_clearance",
-          "value": "CuVt0W4DQQZGkMO4bMg0diGNwYXtVclY5I7ZFrj4YUYRjeL4o7DpWvdeYlavXUzYSCEKoKGXHI6Fs-KwBgVKF_TlXfEbp-v8a7WzEc-mMYtlAC09PEeu7JUfac_hfShHnu0iz8jPE-wnUwh2Cq_aARZeXWigIbk0SfaZEl6GLOAJH7NTHhZXLhT8kZqXl4r3I6oQm3535xA5pI7sWihDZaqso1vcqt5oPyzsA8PKg5A54YKuryCdjfIk0ArY-mwFGW2n_iy79BhWp5jb1XO41xUjUO08sGV8C5ncAty-G5oTmkWK-61jFXhx-pYBYaOr7aedznFo2xixjbOqwUFl6p8VMH86-Si31l3vA3vMTvzGGDokdriiJVfLXUz4jMGTFJgeq5lxkdIIUa5eEE5aWcde0N-PudiUwDQE41PtS9Ay0fxMYtiIJuwzI3Yb3n8cImDQNnmFrKMgSiJJYZVcyG3Mi90yVLAwnQJ_zNTXO6b8w1s4_4mkJaDbEq8E5wJdUB3pHQrIeFpEnEHhJJYnYtGt7cB2ELDSNXnymWD4469xwHhHBXHw7YeFkRG3A04HIo_V-d58hXVAXNUad2DnEPPAefUorfyYwU-XKW06pBzexLf9fStft0Bkw6_NL9iTBmegXkFB7mquFGTTjE7zWVR9Fptr0xsAe0JmlVmVdSHiuDEo0AjWL1o",
+          "name": "__cf_bm",
+          "value": "jW2flEDVaQWF3TMyzIJk6T1D4nU5TS4mMBjELW6c7oI-1795932372.027329-1.0.1.1-Ey9dQbYO1HK0WWh4mFEm6QQ50oEZcSy_.Lo88LV61Ph7ybM37tVmjBvh5mjy3idJbrWOi_q_HEPq6__NLDUjJ.QQ8iTxNhDwFdpPMmzq5TZ.eBPRIh3GNJiT86a8LZdW",
           "domain": ".ademe.fr",
           "path": "/",
-          "expires": 1826251372.296809,
-          "size": 707,
+          "expires": 1795934172.03956,
+          "size": 205,
           "httpOnly": true,
           "secure": true,
           "session": false,
@@ -11743,18 +11874,18 @@
       "headers": {
         "cache-control": "max-age=10800, public",
         "cf-cache-status": "DYNAMIC",
-        "cf-ray": "a5ab5ce08eefec03-IAD",
+        "cf-ray": "a61f6cc98fe9b00e-CDG",
         "content-encoding": "gzip",
         "content-language": "fr",
         "content-security-policy": "frame-ancestors 'self';",
         "content-type": "text/html; charset=UTF-8",
-        "date": "Sun, 15 Nov 2026 04:02:52 GMT",
+        "date": "Sun, 29 Nov 2026 06:06:11 GMT",
         "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
-        "last-modified": "Thu, 12 Nov 2026 08:56:36 GMT",
+        "last-modified": "Fri, 27 Nov 2026 16:39:43 GMT",
         "permissions-policy": "geolocation=(self), microphone=(), camera=(), fullscreen=*",
         "referrer-policy": "strict-origin",
         "server": "cloudflare",
-        "set-cookie": "__cf_bm=zZ5675nErqD8t6vsnd.IohF8hwP_DKjJEGUyKFtBjDU-1794715371.602733-1.0.1.1-USSMYp.LouydOvgzvLORtLMwzhng2bDva9ZIZdUjX3T8UjqfzzE_LkQqf698IkkJpD5uihI3Rp2ggf_n0NGnorDpqjtHjZ68NomsMCK6cxYLQXrqwVlsHdcdBPHM3I1b; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=ademe.fr; Expires=Sun, 15 Nov 2026 04:32:51 GMT",
+        "set-cookie": "__cf_bm=v0IME0mfFXvw25KyPF8X1FqHbQdAmkjOP9DvlbAHR3w-1795932371.4448657-1.0.1.1-te9Bou1aBU45EJKp__DAWi_d33_nLgzKM13OL4zyLm9tc8bwH7C2EgIN6vlekJ66lYqJ91X61j57uHc3Vk3_agC3iv3u5PCzMZvdoiAkpvZrkEUmy.5n2MPvmn2qNQp2; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=ademe.fr; Expires=Sun, 29 Nov 2026 06:36:11 GMT",
         "strict-transport-security": "max-age=16070400; includeSubDomains; preload",
         "vary": "Cookie,Origin",
         "x-content-type-options": "nosniff",
@@ -11765,7 +11896,7 @@
       "endpoints": [
         {
           "hostname": "filieres-rep.ademe.fr",
-          "ip": "104.18.0.202",
+          "ip": "104.18.1.202",
           "geoip": {
             "registered_country": {
               "geoname_id": 6252001,
@@ -11917,7 +12048,7 @@
         },
         {
           "hostname": "www.googletagmanager.com",
-          "ip": "142.251.179.97",
+          "ip": "142.251.142.8",
           "geoip": {
             "continent": {
               "code": "NA",
@@ -12090,7 +12221,7 @@
       {
         "requestedUrl": "https://filieres-rep.ademe.fr/",
         "finalUrl": "https://filieres-rep.ademe.fr/",
-        "fetchTime": "2026-11-15T04:14:06.786Z",
+        "fetchTime": "2026-11-29T06:17:59.157Z",
         "runWarnings": [],
         "categories": {
           "performance": {
@@ -12101,7 +12232,7 @@
               "snapshot"
             ],
             "id": "performance",
-            "score": 0.72
+            "score": 0.64
           },
           "accessibility": {
             "title": "Accessibility",
@@ -12153,53 +12284,53 @@
             "description": "Collects all available metrics.",
             "score": null,
             "scoreDisplayMode": "informative",
-            "numericValue": 7275,
+            "numericValue": 8975,
             "numericUnit": "millisecond",
             "details": {
               "type": "debugdata",
               "items": [
                 {
-                  "firstContentfulPaint": 2714,
-                  "firstMeaningfulPaint": 2714,
-                  "largestContentfulPaint": 3389,
-                  "interactive": 7275,
-                  "speedIndex": 6863,
-                  "totalBlockingTime": 230,
-                  "maxPotentialFID": 510,
-                  "cumulativeLayoutShift": 0.014971148490905762,
-                  "cumulativeLayoutShiftMainFrame": 0.014971148490905762,
-                  "totalCumulativeLayoutShift": 0.014971148490905762,
+                  "firstContentfulPaint": 2868,
+                  "firstMeaningfulPaint": 2868,
+                  "largestContentfulPaint": 6018,
+                  "interactive": 8975,
+                  "speedIndex": 4594,
+                  "totalBlockingTime": 101,
+                  "maxPotentialFID": 117,
+                  "cumulativeLayoutShift": 0.006987223307291667,
+                  "cumulativeLayoutShiftMainFrame": 0.006987223307291667,
+                  "totalCumulativeLayoutShift": 0.006987223307291667,
                   "observedTimeOrigin": 0,
-                  "observedTimeOriginTs": 796813435,
+                  "observedTimeOriginTs": 29604460672,
                   "observedNavigationStart": 0,
-                  "observedNavigationStartTs": 796813435,
-                  "observedFirstPaint": 491,
-                  "observedFirstPaintTs": 797304107,
-                  "observedFirstContentfulPaint": 491,
-                  "observedFirstContentfulPaintTs": 797304107,
-                  "observedFirstContentfulPaintAllFrames": 491,
-                  "observedFirstContentfulPaintAllFramesTs": 797304107,
-                  "observedFirstMeaningfulPaint": 491,
-                  "observedFirstMeaningfulPaintTs": 797304107,
-                  "observedLargestContentfulPaint": 491,
-                  "observedLargestContentfulPaintTs": 797304107,
-                  "observedLargestContentfulPaintAllFrames": 491,
-                  "observedLargestContentfulPaintAllFramesTs": 797304107,
-                  "observedTraceEnd": 4588,
-                  "observedTraceEndTs": 801401217,
-                  "observedLoad": 2019,
-                  "observedLoadTs": 798832297,
-                  "observedDomContentLoaded": 2,
-                  "observedDomContentLoadedTs": 796815593,
-                  "observedCumulativeLayoutShift": 0.014971148490905762,
-                  "observedCumulativeLayoutShiftMainFrame": 0.014971148490905762,
-                  "observedTotalCumulativeLayoutShift": 0.014971148490905762,
-                  "observedFirstVisualChange": 491,
-                  "observedFirstVisualChangeTs": 797304435,
-                  "observedLastVisualChange": 2560,
-                  "observedLastVisualChangeTs": 799373435,
-                  "observedSpeedIndex": 1919,
-                  "observedSpeedIndexTs": 798732637
+                  "observedNavigationStartTs": 29604460672,
+                  "observedFirstPaint": 316,
+                  "observedFirstPaintTs": 29604776892,
+                  "observedFirstContentfulPaint": 316,
+                  "observedFirstContentfulPaintTs": 29604776892,
+                  "observedFirstContentfulPaintAllFrames": 316,
+                  "observedFirstContentfulPaintAllFramesTs": 29604776892,
+                  "observedFirstMeaningfulPaint": 316,
+                  "observedFirstMeaningfulPaintTs": 29604776892,
+                  "observedLargestContentfulPaint": 316,
+                  "observedLargestContentfulPaintTs": 29604776892,
+                  "observedLargestContentfulPaintAllFrames": 316,
+                  "observedLargestContentfulPaintAllFramesTs": 29604776892,
+                  "observedTraceEnd": 2910,
+                  "observedTraceEndTs": 29607371039,
+                  "observedLoad": 578,
+                  "observedLoadTs": 29605038697,
+                  "observedDomContentLoaded": 0,
+                  "observedDomContentLoadedTs": 29604461113,
+                  "observedCumulativeLayoutShift": 0.006987223307291667,
+                  "observedCumulativeLayoutShiftMainFrame": 0.006987223307291667,
+                  "observedTotalCumulativeLayoutShift": 0.006987223307291667,
+                  "observedFirstVisualChange": 316,
+                  "observedFirstVisualChangeTs": 29604776672,
+                  "observedLastVisualChange": 941,
+                  "observedLastVisualChangeTs": 29605401672,
+                  "observedSpeedIndex": 560,
+                  "observedSpeedIndexTs": 29605020945
                 },
                 {
                   "lcpInvalidated": false
@@ -12217,23 +12348,23 @@
               "type": "debugdata",
               "items": [
                 {
-                  "numRequests": 73,
+                  "numRequests": 67,
                   "numScripts": 31,
                   "numStylesheets": 3,
                   "numFonts": 4,
-                  "numTasks": 1765,
-                  "numTasksOver10ms": 11,
+                  "numTasks": 1580,
+                  "numTasksOver10ms": 13,
                   "numTasksOver25ms": 3,
-                  "numTasksOver50ms": 3,
-                  "numTasksOver100ms": 1,
+                  "numTasksOver50ms": 2,
+                  "numTasksOver100ms": 0,
                   "numTasksOver500ms": 0,
-                  "rtt": 2.122,
-                  "throughput": 44610881.222896464,
-                  "maxRtt": 92.41799999999998,
-                  "maxServerLatency": 171.15299999999996,
-                  "totalByteWeight": 1621816,
-                  "totalTaskTime": 676.6219999999984,
-                  "mainDocumentTransferSize": 11146
+                  "rtt": 1.9300000000000002,
+                  "throughput": 119848710.20431754,
+                  "maxRtt": 9.616000000000001,
+                  "maxServerLatency": 18.339,
+                  "totalByteWeight": 1495486,
+                  "totalTaskTime": 541.0879999999964,
+                  "mainDocumentTransferSize": 11223
                 }
               ]
             }
@@ -12275,12 +12406,13 @@
       "detected": true
     },
     "summary": {
+      "404": 6,
       "cookiesGrade": "B",
       "cookiesCount": 2,
       "trackersGrade": "C",
       "trackersCount": 9,
-      "lighthouse_performance": 0.72,
-      "lighthouse_performanceGrade": "B",
+      "lighthouse_performance": 0.64,
+      "lighthouse_performanceGrade": "C",
       "lighthouse_accessibility": 1,
       "lighthouse_accessibilityGrade": "A",
       "lighthouse_best-practices": 0.75,
@@ -12317,15 +12449,15 @@
         },
         {
           "type": "unknown",
-          "url": "https://cdn.tarteaucitron.io/css/tarteaucitron.min.css?v=1.37.0"
+          "url": "https://cdn.tarteaucitron.io/css/tarteaucitron.min.css?v=1.38.0"
         },
         {
           "type": "unknown",
-          "url": "https://cdn.tarteaucitron.io/lang/tarteaucitron.fr.min.js?v=1.37.0"
+          "url": "https://cdn.tarteaucitron.io/lang/tarteaucitron.fr.min.js?v=1.38.0"
         },
         {
           "type": "unknown",
-          "url": "https://cdn.tarteaucitron.io/tarteaucitron.services.min.js?v=1.37.0"
+          "url": "https://cdn.tarteaucitron.io/tarteaucitron.services.min.js?v=1.38.0"
         },
         {
           "type": "unknown",
@@ -12335,11 +12467,27 @@
       "cookies": [
         {
           "name": "__cf_bm",
-          "value": "_i8VOIKaMvUOh_sevUNF5xzcPciyRskiN41OtDTh9QQ-1794715562.1904945-1.0.1.1-8FHyQ48ZVL08gNlDTKpH_w8uFBkxT7W48OCEyCWuyVjWNz8zKhus5cOoqIW8rz1vuax7HjFbn2ecSe_XUO.TgjDXpCGcALYxDqmE3jWkhRVbBPGEu0gM4wWJU0caNZdl",
+          "value": "kw4YnTUjI4iOjOZuOjNCm..1Flo2qGIa7mWa79Bq.BA-1795932500.044656-1.0.1.1-rp0dltRArcpeGBiwW5OcH8yVdK.12U6hXNf8ocNsewCf.lJdIp7_HhGsKXqntBWsGUYsXFrTEu.8MBAtRYaIigdgp4F9QZHzLgEimYrEWYpHFQz6nv1wcuA3dJmLVUbF",
           "domain": ".ademe.fr",
           "path": "/",
-          "expires": 1794717362.203142,
-          "size": 206,
+          "expires": 1795934300.05433,
+          "size": 205,
+          "httpOnly": true,
+          "secure": true,
+          "session": false,
+          "sameSite": "None",
+          "priority": "Medium",
+          "sourceScheme": "Secure",
+          "partitionKey": "https://ademe.fr",
+          "sameParty": false
+        },
+        {
+          "name": "cf_clearance",
+          "value": "CpApszPVWAEbZt4nbmvI4T6F8XxNjwrL3oJvZJIYMyEhCOmijwyLBTp2Ae_FXlLZgkI2pvl7-nY_XssqDs6oOU2ijl-_eeoFgq6qEQQIgWU8SkwFBtlxxk-1vM1OS14jYOZQN7q2MEbCeNshzEXsGNzYBGHd7fW-vM4A00Zg_KyhlRXCIWoKPW4xwySsBrtP2ASHZr5UER8UoIbF8u27T6sJd4tleogT_eL7FuEx8aXu0fsmxEdgNIsMfo-82J7Su2mALl5Kxt4sQ2hhuy1Z5J25MfHcugdsPVktZd_hYtXBBOYPhQBWBmjkE8UTU2tAcacMDiGZW4ovcp0XFo-F1Cuy6uti9rPqL2bt4_n2rWUOjUk50z6OnY94yalfyNv5JE953JZtS17Ixay3Zfq1aDkNhSalyIuOPCH_zzuxI4GMzQV80pGe54MUG3IFv-XRk2US12EA1Kgpt5ZJkouA0o6UYSdTjsJ2L_CkuEYrFShUH4rWQZ6TnSeph_J1sj2CiQEzguiNsrhZcbHNHaMlfiQqhVwdpwTCrEsBAsSwhX6_PednsCSiO9XZIGa_6CaCRNeLsnku4DrnikjAZGfDnfrsxO0EjJGcrk_N4ES29Sg_lDRVwf0xaprS2ArzCibSjT6HIYZ8_m5WLenEIjVQzBZC7iFUAsVud3YdhSV2Et-ynrsxrL2PBIWpn7smMA6Z8Iyy_lyPEVw6Akjg2tn_jALTJLl_0Q53uyrsmhT9o2MfAsTxD4UMKg",
+          "domain": ".ademe.fr",
+          "path": "/",
+          "expires": 1827468500.054233,
+          "size": 770,
           "httpOnly": true,
           "secure": true,
           "session": false,
@@ -12354,13 +12502,13 @@
         "access-control-allow-origin": "*",
         "cache-control": "no-cache, no-store, must-revalidate",
         "cf-cache-status": "DYNAMIC",
-        "cf-ray": "a5ab6181ed102434-IAD",
+        "cf-ray": "a61f6feae996d15e-CDG",
         "content-encoding": "gzip",
         "content-security-policy": "frame-ancestors 'self' prod-bilansges.prod.ademe-scw.fr;",
         "content-type": "text/html",
-        "date": "Sun, 15 Nov 2026 04:06:01 GMT",
+        "date": "Sun, 29 Nov 2026 06:08:19 GMT",
         "expires": "0",
-        "last-modified": "Tue, 10 Nov 2026 15:21:40 GMT",
+        "last-modified": "Tue, 24 Nov 2026 06:21:26 GMT",
         "permissions-policy": "geolocation=(self), microphone=(), camera=(), fullscreen=*",
         "pragma": "no-cache",
         "referrer-policy": "strict-origin",
@@ -12625,7 +12773,7 @@
       {
         "requestedUrl": "https://www.bilans-ges.ademe.fr/",
         "finalUrl": "https://bilans-ges.ademe.fr/",
-        "fetchTime": "2026-11-15T04:07:17.763Z",
+        "fetchTime": "2026-11-29T06:10:07.861Z",
         "runWarnings": [
           "The page may not be loading as expected because your test URL (https://www.bilans-ges.ademe.fr/) was redirected to https://bilans-ges.ademe.fr/. Try testing the second URL directly."
         ],
@@ -12638,7 +12786,7 @@
               "snapshot"
             ],
             "id": "performance",
-            "score": 0.16
+            "score": 0.25
           },
           "accessibility": {
             "title": "Accessibility",
@@ -12690,53 +12838,53 @@
             "description": "Collects all available metrics.",
             "score": null,
             "scoreDisplayMode": "informative",
-            "numericValue": 7349,
+            "numericValue": 21627,
             "numericUnit": "millisecond",
             "details": {
               "type": "debugdata",
               "items": [
                 {
-                  "firstContentfulPaint": 4696,
-                  "firstMeaningfulPaint": 6478,
-                  "largestContentfulPaint": 37678,
-                  "interactive": 7349,
-                  "speedIndex": 6823,
-                  "totalBlockingTime": 1495,
-                  "maxPotentialFID": 1264,
+                  "firstContentfulPaint": 4406,
+                  "firstMeaningfulPaint": 6050,
+                  "largestContentfulPaint": 37144,
+                  "interactive": 21627,
+                  "speedIndex": 10893,
+                  "totalBlockingTime": 383,
+                  "maxPotentialFID": 212,
                   "cumulativeLayoutShift": 0.540625,
                   "cumulativeLayoutShiftMainFrame": 0.540625,
                   "totalCumulativeLayoutShift": 0.540625,
                   "observedTimeOrigin": 0,
-                  "observedTimeOriginTs": 146048546,
+                  "observedTimeOriginTs": 29133146097,
                   "observedNavigationStart": 0,
-                  "observedNavigationStartTs": 146048546,
-                  "observedFirstPaint": 1975,
-                  "observedFirstPaintTs": 148023278,
-                  "observedFirstContentfulPaint": 1975,
-                  "observedFirstContentfulPaintTs": 148023278,
-                  "observedFirstContentfulPaintAllFrames": 1975,
-                  "observedFirstContentfulPaintAllFramesTs": 148023278,
-                  "observedFirstMeaningfulPaint": 2048,
-                  "observedFirstMeaningfulPaintTs": 148096726,
-                  "observedLargestContentfulPaint": 2373,
-                  "observedLargestContentfulPaintTs": 148421625,
-                  "observedLargestContentfulPaintAllFrames": 2373,
-                  "observedLargestContentfulPaintAllFramesTs": 148421625,
-                  "observedTraceEnd": 4784,
-                  "observedTraceEndTs": 150832078,
-                  "observedLoad": 2044,
-                  "observedLoadTs": 148092761,
-                  "observedDomContentLoaded": 6,
-                  "observedDomContentLoadedTs": 146054845,
+                  "observedNavigationStartTs": 29133146097,
+                  "observedFirstPaint": 428,
+                  "observedFirstPaintTs": 29133573752,
+                  "observedFirstContentfulPaint": 428,
+                  "observedFirstContentfulPaintTs": 29133573752,
+                  "observedFirstContentfulPaintAllFrames": 428,
+                  "observedFirstContentfulPaintAllFramesTs": 29133573752,
+                  "observedFirstMeaningfulPaint": 495,
+                  "observedFirstMeaningfulPaintTs": 29133640894,
+                  "observedLargestContentfulPaint": 891,
+                  "observedLargestContentfulPaintTs": 29134037559,
+                  "observedLargestContentfulPaintAllFrames": 891,
+                  "observedLargestContentfulPaintAllFramesTs": 29134037559,
+                  "observedTraceEnd": 2921,
+                  "observedTraceEndTs": 29136067523,
+                  "observedLoad": 445,
+                  "observedLoadTs": 29133591496,
+                  "observedDomContentLoaded": 1,
+                  "observedDomContentLoadedTs": 29133147028,
                   "observedCumulativeLayoutShift": 0.540625,
                   "observedCumulativeLayoutShiftMainFrame": 0.540625,
                   "observedTotalCumulativeLayoutShift": 0.540625,
-                  "observedFirstVisualChange": 1975,
-                  "observedFirstVisualChangeTs": 148023546,
-                  "observedLastVisualChange": 2608,
-                  "observedLastVisualChangeTs": 148656546,
-                  "observedSpeedIndex": 2408,
-                  "observedSpeedIndexTs": 148456622
+                  "observedFirstVisualChange": 429,
+                  "observedFirstVisualChangeTs": 29133575097,
+                  "observedLastVisualChange": 894,
+                  "observedLastVisualChangeTs": 29134040097,
+                  "observedSpeedIndex": 784,
+                  "observedSpeedIndexTs": 29133929942
                 },
                 {
                   "lcpInvalidated": false
@@ -12758,19 +12906,19 @@
                   "numScripts": 23,
                   "numStylesheets": 2,
                   "numFonts": 3,
-                  "numTasks": 1770,
-                  "numTasksOver10ms": 16,
-                  "numTasksOver25ms": 8,
+                  "numTasks": 1675,
+                  "numTasksOver10ms": 12,
+                  "numTasksOver25ms": 4,
                   "numTasksOver50ms": 2,
-                  "numTasksOver100ms": 1,
-                  "numTasksOver500ms": 1,
-                  "rtt": 5.6419999999999995,
-                  "throughput": 140583070.84521067,
-                  "maxRtt": 87.587,
-                  "maxServerLatency": 171.251,
-                  "totalByteWeight": 6935658,
-                  "totalTaskTime": 1263.084999999968,
-                  "mainDocumentTransferSize": 13173
+                  "numTasksOver100ms": 0,
+                  "numTasksOver500ms": 0,
+                  "rtt": 2.22,
+                  "throughput": 344589130.5181433,
+                  "maxRtt": 7.296000000000001,
+                  "maxServerLatency": 13.979000000000001,
+                  "totalByteWeight": 6935127,
+                  "totalTaskTime": 532.2219999999992,
+                  "mainDocumentTransferSize": 13205
                 }
               ]
             }
@@ -12821,11 +12969,11 @@
     "summary": {
       "404": "A+",
       "cookiesGrade": "B",
-      "cookiesCount": 1,
+      "cookiesCount": 2,
       "trackersGrade": "C",
       "trackersCount": 6,
-      "lighthouse_performance": 0.16,
-      "lighthouse_performanceGrade": "F",
+      "lighthouse_performance": 0.25,
+      "lighthouse_performanceGrade": "E",
       "lighthouse_accessibility": 1,
       "lighthouse_accessibilityGrade": "A",
       "lighthouse_best-practices": 0.75,
