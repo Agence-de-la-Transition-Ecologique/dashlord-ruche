@@ -18,15 +18,15 @@
     },
     {
       "type": "unknown",
-      "url": "https://cdn.tarteaucitron.io/css/tarteaucitron.min.css?v=1.37.0"
+      "url": "https://cdn.tarteaucitron.io/css/tarteaucitron.min.css?v=1.38.0"
     },
     {
       "type": "unknown",
-      "url": "https://cdn.tarteaucitron.io/lang/tarteaucitron.fr.min.js?v=1.37.0"
+      "url": "https://cdn.tarteaucitron.io/lang/tarteaucitron.fr.min.js?v=1.38.0"
     },
     {
       "type": "unknown",
-      "url": "https://cdn.tarteaucitron.io/tarteaucitron.services.min.js?v=1.37.0"
+      "url": "https://cdn.tarteaucitron.io/tarteaucitron.services.min.js?v=1.38.0"
     },
     {
       "type": "unknown",
@@ -36,11 +36,27 @@
   "cookies": [
     {
       "name": "__cf_bm",
-      "value": "2TwGfWZrwaUymHPPcCQ6KhhKqLrEVugbuZpmGSOpoh0-1795319520.4200618-1.0.1.1-TtEksOaZfB8jp12fzFBliJV7E8W5vLdH3QYCGzPxRPztZAG3_1.0BU.W0mByMD_PnekoV5jVPW37h9PLG5QiiM74fG9aZxMBCvWZcAR91hmVmF2KE3fni7kRoKgE8AnF",
+      "value": "7CCAztw2DxjU2bzy.QuVFBxTpiYwhdeYXBEbvoXvojA-1795926113.7164729-1.0.1.1-yjdBsaaU8l_BujStdZzcBSQTl3svyypYK39g1V6svbJfCNa.Q64zSg_Lya3RU84jkEpeHGNo9_v9.Ms.blxYjQ83HQRskSu7.qyXb2nqWLYO7UM9lC1n4_fyC3r2cGmB",
       "domain": ".ademe.fr",
       "path": "/",
-      "expires": 1795321320.427026,
+      "expires": 1795927913.728924,
       "size": 206,
+      "httpOnly": true,
+      "secure": true,
+      "session": false,
+      "sameSite": "None",
+      "priority": "Medium",
+      "sourceScheme": "Secure",
+      "partitionKey": "https://ademe.fr",
+      "sameParty": false
+    },
+    {
+      "name": "cf_clearance",
+      "value": "CtVwzQLJnCNCLD-jl4koETEcXpAodkBOpF2DoZAgcccjk1PvMT0HIp0ni5ByrF1yZX5e8ZOgW1dG9A3EGH0mDW_Uw5YMzOSESjkDUJzaXmudjKMIWE7WewMvp8I7fJb5kTyfl3oSO7_6VzSI2Y_oMl2igetcA9W_vXKC52Z_Zquotps-_kWCKyLhczxKO9CH8yeaz7cIl06adnBTk5iQytbXGmMV9WtiRknGcKX4GIBs8o7ClSr7-p1u6qS454-5tS4xcENm_-UjymjUpXTqYrKMxii0WTK1ZaQ6EeQf3cKWCWgWIWBn90PdK8rTwEW1n2RpZUIuJQfEpYl4wlAC2InLxx_utHCVvnpEdKnwXbhEAjizOR0aLlepiLLpBKpET-JgXuU6cl7xHyuiZNrzCiSUkjF80CAsMIym7aV9TiAMu46rfVJJ82iGxWweAz6IoaBfzc-pJoSUB1zq7ElBxsttC9KquvFpsCihmwmFOwx07REXZ2zCC77QMqRy608JKCHTQY5ARr6SkLpRH7FmvuuOgqb359IDad9p1mfxOVei_VdQ6YklBCc8jyVFP5WPcjcwqrmR8t2b0dMnTHYaMIu_yFULCvsoSv-4b4NC3NOHiOgBHpECrEu0fI-pTUDIjMHPiXPlS5VyBTGpprT4XCUIj28YPgGEqtOXSiOYv1Z3hC5CM_LqJI5y8-4_EWerQ8aj1fseNS_OGHeH9zFghQLumcWu0OCDkf2HYrW-NQRhCq6MrgApPQ",
+      "domain": ".ademe.fr",
+      "path": "/",
+      "expires": 1827462113.728778,
+      "size": 770,
       "httpOnly": true,
       "secure": true,
       "session": false,
@@ -54,22 +70,22 @@
   "headers": {
     "cache-control": "max-age=0, must-revalidate, private",
     "cf-cache-status": "DYNAMIC",
-    "cf-ray": "a5e4fa97c8224e80-CDG",
+    "cf-ray": "a61ed3ff782bd64e-CDG",
     "content-encoding": "gzip",
     "content-security-policy": "frame-ancestors 'self';",
     "content-type": "text/html; charset=UTF-8",
-    "date": "Sun, 22 Nov 2026 03:52:00 GMT",
-    "expires": "Sun, 22 Nov 2026 03:52:00 GMT",
+    "date": "Sun, 29 Nov 2026 04:21:53 GMT",
+    "expires": "Sun, 29 Nov 2026 04:21:53 GMT",
     "permissions-policy": "geolocation=(self), microphone=(), camera=(), fullscreen=*",
     "referrer-policy": "strict-origin",
     "server": "cloudflare",
-    "server-timing": "intid;desc=1ba9c809d89dd54d",
-    "set-cookie": "__cf_bm=mpyfq2RPmeoWlalnbeuGCQGRN7fsVNVsVewlho9GS_8-1795319519.9697464-1.0.1.1-ZvtnJCgqgnZu7uJlDP1eQGX1d7TJF5loCYCpK9BcOdeSOECiU5sRAwo8O_ukAgJAaav5saWXl6cb5hxPmomu0udGj0nVPA742x0xzUcUPgzwWqaYzsXGuA3fF61yCo0V; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=ademe.fr; Expires=Sun, 22 Nov 2026 04:22:00 GMT",
+    "server-timing": "intid;desc=97083522a94eebd2",
+    "set-cookie": "__cf_bm=ngWjUZ6giMIN64tIXhOeHEfuiJ1Xusnl9NDBlRa5C68-1795926113.19169-1.0.1.1-bOSKYxNvPfhEUZ0BkM.lZAlQzqRh14vmPqE7Y73vnOycPDDvWfljTgKkTWEp7TESRb15lUCo_gQF_JmwIvPRyY8B06VmpetJIpV7Cd6A5L7bym1Ussr3rCIM9c..zEKB; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=ademe.fr; Expires=Sun, 29 Nov 2026 04:51:53 GMT",
     "strict-transport-security": "max-age=16070400; includeSubDomains; preload",
     "vary": "Accept-Encoding,Origin",
     "x-content-type-options": "nosniff",
     "x-frame-options": "sameorigin",
-    "x-powered-by": "PHP/8.1.31",
+    "x-powered-by": "PHP/8.4.28",
     "x-xss-protection": "1; mode=block"
   },
   "endpoints": [
@@ -207,7 +223,7 @@
     },
     {
       "hostname": "www.googletagmanager.com",
-      "ip": "172.217.22.72",
+      "ip": "142.251.142.8",
       "geoip": {
         "continent": {
           "code": "NA",
