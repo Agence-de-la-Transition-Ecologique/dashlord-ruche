@@ -10,25 +10,25 @@
     },
     {
       "type": "unknown",
-      "url": "https://cdn.tarteaucitron.io/css/tarteaucitron.min.css?v=1.37.0"
+      "url": "https://cdn.tarteaucitron.io/css/tarteaucitron.min.css?v=1.38.0"
     },
     {
       "type": "unknown",
-      "url": "https://cdn.tarteaucitron.io/lang/tarteaucitron.fr.min.js?v=1.37.0"
+      "url": "https://cdn.tarteaucitron.io/lang/tarteaucitron.fr.min.js?v=1.38.0"
     },
     {
       "type": "unknown",
-      "url": "https://cdn.tarteaucitron.io/tarteaucitron.services.min.js?v=1.37.0"
+      "url": "https://cdn.tarteaucitron.io/tarteaucitron.services.min.js?v=1.38.0"
     }
   ],
   "cookies": [
     {
       "name": "__cf_bm",
-      "value": "PqMH1qNU6xZoI0ucKyh1.D4aWSHLLlA28AH5msSOHPw-1794713677.3611925-1.0.1.1-LZ.0zk4L.5CBBsz7ja.A7QFQAeoAc12bqzlnJRBB2OvOx.vXPxtJ5XvkYbRNoIJ46skihODIagHU16fvAt1myXCjlruFt3y1IkkTRL0OmMd0qvPPyiQJUC75OiAIoKw5",
+      "value": "MtTACjjnr3h.vyCG5pVE1Bswb0v2L51qrla0VHCmF4I-1795926323.674006-1.0.1.1-lPSFk1UEMwvfiCRaZGAqoCv7v5l8nAHRCJpb..QLu44_FM2ges9d9XCMm9KMxxtwN0yZ7RCx2TrNbpkWrFuGNHgMj7sciXc5oeENDez4HxTowftfGxYVWhdwTbbTYT4T",
       "domain": ".selecdepol.fr",
       "path": "/",
-      "expires": 1794715477.391973,
-      "size": 206,
+      "expires": 1795928123.689837,
+      "size": 205,
       "httpOnly": true,
       "secure": true,
       "session": false,
@@ -42,28 +42,28 @@
   "headers": {
     "cache-control": "max-age=10800, public",
     "cf-cache-status": "DYNAMIC",
-    "cf-ray": "a5ab337b0b81dd76-PDX",
+    "cf-ray": "a61ed9206c0c01b7-CDG",
     "content-encoding": "gzip",
     "content-language": "fr",
     "content-type": "text/html; charset=UTF-8",
-    "date": "Sun, 15 Nov 2026 03:34:36 GMT",
+    "date": "Sun, 29 Nov 2026 04:25:23 GMT",
     "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
-    "last-modified": "Wed, 28 Oct 2026 13:57:12 GMT",
+    "last-modified": "Fri, 27 Nov 2026 18:08:45 GMT",
     "permissions-policy": "geolocation=(self), microphone=(), camera=(), fullscreen=*",
     "server": "cloudflare",
-    "set-cookie": "__cf_bm=Ubserl054fvBDLUA7zaAzg4OE6BsBhTUP49oTKIavDo-1794713676.010674-1.0.1.1-6Xc1dX6E0XVZa7JG_nVoJdWAGaOPeXenrlECSzAsO8.D94Pgbw9Abt_Og.n3CwYUMzijxhv3uDS1tRFtpk4UXJNwm1blOa2cMlv.c5z4SlrexE8B4clegXKVVT5GBdK1; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=selecdepol.fr; Expires=Sun, 15 Nov 2026 04:04:36 GMT",
+    "set-cookie": "__cf_bm=8QCXRSl_jOY3A90z_kJeevmSCZZTcD6Ry0oUjAVNtIo-1795926323.2671309-1.0.1.1-pmBm5wk9Cf6WIQfuxtwYUZkiRJiS4iH.Ec2o3Fc1ogTKaDnENVIyfd45TDwUwFHCrwLoCGVBf51pBCscIoEgNHgeR0tGtTxBgtkl2TS6hTIWlV6UnW_OHAmOPu.uZoLP; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=selecdepol.fr; Expires=Sun, 29 Nov 2026 04:55:23 GMT",
     "strict-transport-security": "max-age=16070400; includeSubDomains; preload",
     "vary": "Cookie",
     "x-content-type-options": "nosniff",
     "x-drupal-cache": "HIT",
-    "x-drupal-dynamic-cache": "MISS",
+    "x-drupal-dynamic-cache": "HIT",
     "x-frame-options": "SAMEORIGIN",
     "x-xss-protection": "1; mode=block"
   },
   "endpoints": [
     {
       "hostname": "selecdepol.fr",
-      "ip": "104.18.14.178",
+      "ip": "104.18.15.178",
       "geoip": {
         "registered_country": {
           "geoname_id": 6252001,
