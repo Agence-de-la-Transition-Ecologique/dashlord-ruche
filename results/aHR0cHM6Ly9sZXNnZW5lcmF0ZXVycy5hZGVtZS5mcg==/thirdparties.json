@@ -110,15 +110,15 @@
     },
     {
       "type": "unknown",
-      "url": "https://cdn.tarteaucitron.io/css/tarteaucitron.min.css?v=1.37.0"
+      "url": "https://cdn.tarteaucitron.io/css/tarteaucitron.min.css?v=1.38.0"
     },
     {
       "type": "unknown",
-      "url": "https://cdn.tarteaucitron.io/lang/tarteaucitron.fr.min.js?v=1.37.0"
+      "url": "https://cdn.tarteaucitron.io/lang/tarteaucitron.fr.min.js?v=1.38.0"
     },
     {
       "type": "unknown",
-      "url": "https://cdn.tarteaucitron.io/tarteaucitron.services.min.js?v=1.37.0"
+      "url": "https://cdn.tarteaucitron.io/tarteaucitron.services.min.js?v=1.38.0"
     },
     {
       "type": "unknown",
@@ -128,11 +128,11 @@
   "cookies": [
     {
       "name": "__cf_bm",
-      "value": "oMNjC7in3QozaCc4uFQIPPDEq7CYZE3UfCx2xybdqCI-1795322198.937924-1.0.1.1-ZAabh470ioqLdPvHd2qx5JfnKbjy1AsTg3rLCtOWzV9834N9EbYNz_dbMldkFxJKcsMHjxxlXjVwbhF1U3kX3x7hqj0EuWij3l6Ii6ISz3CENxIpXUaQ2Ba8b8BOYM6n",
+      "value": ".u.Jm0lWGHQ1tN9fAl..6yO1TtXCFMm_80LXOWUZ2xk-1795928874.0741887-1.0.1.1-0Q.u31jkyawAE0o5DRD63JPcb3VmPzbsgV8KDNsiugVhV65uYsaPy4I_BAi.A.8t6PoTe6TmTKDL9VfVw80VFYsqLNd4pG4jsKmT83rJf7tsqLj7WD4EPhxkgTE6Iiw2",
       "domain": ".ademe.fr",
       "path": "/",
-      "expires": 1795323998.960256,
-      "size": 205,
+      "expires": 1795930674.08395,
+      "size": 206,
       "httpOnly": true,
       "secure": true,
       "session": false,
@@ -145,20 +145,20 @@
   ],
   "headers": {
     "cf-cache-status": "DYNAMIC",
-    "cf-ray": "a5e53bf42cc5c702-CDG",
+    "cf-ray": "a61f175babc3d09a-CDG",
     "content-encoding": "gzip",
     "content-type": "text/html; charset=UTF-8",
-    "date": "Sun, 22 Nov 2026 04:36:38 GMT",
+    "date": "Sun, 29 Nov 2026 05:07:53 GMT",
     "link": "<https://lesgenerateurs.ademe.fr/wp-json/>; rel=\"https://api.w.org/\", <https://lesgenerateurs.ademe.fr/wp-json/wp/v2/pages/502>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\", <https://lesgenerateurs.ademe.fr/>; rel=shortlink",
     "server": "cloudflare",
-    "set-cookie": "__cf_bm=L4cg4NqFLaE3S7NcOZ3pNMPlv9DqjSx5D01Q5NSQbpQ-1795322197.1425283-1.0.1.1-Q41cCadbuUaYfZfumXNDtp3WuaBSSqYul96TFd5TKl6xO.V1fc33wyyR3poXPP4lY.hjDe7H1ms6Sy.yibTz6f46jCIUfXh24gv_.nV1M3hq6GcgfH51gQ3dwOVnFZpy; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=ademe.fr; Expires=Sun, 22 Nov 2026 05:06:38 GMT",
+    "set-cookie": "__cf_bm=PGfVJ6hcOYAB2Uw5tDJowljRF7RTKqpLSI9vo3s4E80-1795928872.265323-1.0.1.1-eFWicVLjI6WtBuO3awGIdbjZVDNeJ1ivdDOUSNvD1BZcXIOmAFhDlwbhWzhLxJ.BTHkRVFrvwxFekljZJ6aOn7G2KowTHAE_WI1UNgcRPCxc6dcynxFYjDKB8yIS41Ru; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=ademe.fr; Expires=Sun, 29 Nov 2026 05:37:53 GMT",
     "vary": "User-Agent,Accept-Encoding,Referer",
     "x-powered-by": "PleskLin"
   },
   "endpoints": [
     {
       "hostname": "lesgenerateurs.ademe.fr",
-      "ip": "104.18.0.202",
+      "ip": "104.18.1.202",
       "geoip": {
         "registered_country": {
           "geoname_id": 6252001,
@@ -274,7 +274,7 @@
     },
     {
       "hostname": "www.googletagmanager.com",
-      "ip": "172.217.22.72",
+      "ip": "172.217.22.104",
       "geoip": {
         "continent": {
           "code": "NA",
