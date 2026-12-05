@@ -3,10 +3,10 @@
   "cookies": [
     {
       "name": "__cf_bm",
-      "value": "vsF0fBfQUOUtAcnbOBOkpMzXIqqjpk7YmuEcq9LFFR4-1794714362.0826652-1.0.1.1-USeVOIfv5Fnx7s7F8KQiFUu8ABPCOzxD45TkxGh8JifEUqo2KFoGCOxuk7rYczoE4kf0mb1a78wPnxdVsTZQHACTJatTU8c3Fgo1uHBqDa4FNJzQPdnK2sP7uZpfMJcc",
+      "value": "0puyVmIIqo4DeuWV99TEY0la63MmdZ6r2t6Z0KKSG9E-1796509810.5690253-1.0.1.1-eBzCqqeq2XcVDfcZdgZa72oU2X6z_La0xdTnyWqGnemVk.zNUPuuN.gSjvbJpIrhgujCxB504iacKqu8_w0GmhCABs78AfkjlWMtwzmawefy_Mj0rxj7Vhg8okTZWnhk",
       "domain": ".fresquedusol.com",
       "path": "/",
-      "expires": 1794716165.010867,
+      "expires": 1796511610.583219,
       "size": 206,
       "httpOnly": true,
       "secure": true,
@@ -21,23 +21,23 @@
   "headers": {
     "alt-svc": "h3=\":443\"; ma=86400",
     "cf-cache-status": "DYNAMIC",
-    "cf-ray": "a5ab444daaac1f2f-SJC",
+    "cf-ray": "a6567e6a193b9e90-CDG",
     "content-encoding": "zstd",
     "content-type": "text/html; charset=UTF-8",
-    "date": "Sun, 15 Nov 2026 03:46:05 GMT",
-    "last-modified": "Sat, 14 Nov 2026 21:58:12 GMT",
+    "date": "Sat, 05 Dec 2026 22:30:10 GMT",
+    "last-modified": "Sat, 05 Dec 2026 13:58:15 GMT",
     "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
     "priority": "u=0,i",
-    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=NKUZFX4O6wLIh0EKXYTiluuMubBfWFZvWGf2z3ZuhLoYMspXfu3JzXg9r791SEBNnqMbMrlfNgZKRqpHZelM%2FgFFFGB78HApPTaEb2xwqW1in35sNoHSYC0a96Vg3RP41pKz\"}]}",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=n2TOv3S6uVpqmjYHQQSMYuSUviMM%2B6heMTdHPZ6jXKbrFoaeoQ7lcuiMeOWK2TXHR6LvJk8A2qZ5YgpaWwNy%2Bm26I4d8PJiNR7ngK2KE3pAeKdfck3bdFVTeQ2a8piG6as4n\"}]}",
     "server": "cloudflare",
     "server-timing": "cfExtPri",
     "vary": "User-Agent,Accept-Encoding,Referer",
-    "x-powered-by": "PHP/8.3.36\nPleskLin"
+    "x-powered-by": "PHP/8.3.37\nPleskLin"
   },
   "endpoints": [
     {
       "hostname": "www.fresquedusol.com",
-      "ip": "172.67.167.51",
+      "ip": "104.21.16.95",
       "geoip": {
         "registered_country": {
           "geoname_id": 6252001,
