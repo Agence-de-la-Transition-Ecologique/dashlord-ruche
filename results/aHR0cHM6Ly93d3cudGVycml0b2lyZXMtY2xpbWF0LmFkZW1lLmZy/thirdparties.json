@@ -2,36 +2,91 @@
   "trackers": [
     {
       "type": "unknown",
-      "url": "https://maintenance.ademe.fr/"
+      "url": "https://tarteaucitron.io/load.js?domain=www.territoires-climat.ademe.fr&uuid=2df1000bf385655312abede8e30421664e7d594e"
+    },
+    {
+      "type": "cloudflare",
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/core-js/2.4.1/core.js",
+      "details": {
+        "id": "cloudflare",
+        "message": "Host files locally"
+      }
     },
     {
       "type": "unknown",
-      "url": "https://maintenance.ademe.fr/logo.jpg"
+      "url": "https://cdntag.tarteaucitron.io/load.js?domain=www.territoires-climat.ademe.fr&uuid=2df1000bf385655312abede8e30421664e7d594e"
+    },
+    {
+      "type": "google",
+      "url": "https://www.google.com/recaptcha/api.js?render=explicit",
+      "details": {
+        "id": "google",
+        "message": "Use hosted Matomo instance"
+      }
+    },
+    {
+      "type": "google",
+      "url": "https://www.gstatic.com/recaptcha/releases/DqDoLJqJmjhqr0vRwNZ2MCHA/recaptcha__en.js",
+      "details": {
+        "id": "google",
+        "message": "Use hosted Matomo instance"
+      }
     },
     {
       "type": "unknown",
-      "url": "https://maintenance.ademe.fr/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a537bc977eb287ac"
+      "url": "https://cdn.tarteaucitron.io/css/tarteaucitron.min.css?v=1.38.0"
     },
     {
       "type": "unknown",
-      "url": "https://maintenance.ademe.fr/cdn-cgi/challenge-platform/h/g/scripts/precursor/c787ce48cf6b/main.js?ray=a537bc977eb287ac"
+      "url": "https://cdn.tarteaucitron.io/lang/tarteaucitron.fr.min.js?v=1.38.0"
     },
     {
       "type": "unknown",
-      "url": "https://maintenance.ademe.fr/cdn-cgi/challenge-platform/h/g/precursor/c787ce48cf6b/0.30279337146258767:1793499563:4-7bi7fd8VImkCBcyY2A7bAsALWrMtGh0Af1Ob08PbI/a537bc977eb287ac"
+      "url": "https://cdn.tarteaucitron.io/tarteaucitron.services.min.js?v=1.38.0"
     },
     {
       "type": "unknown",
-      "url": "https://maintenance.ademe.fr/favicon.ico"
+      "url": "https://logs.tarteaucitron.io/collect"
     }
   ],
   "cookies": [
     {
-      "name": "__cf_bm",
-      "value": "k..xQbyEWdKBg1SBIYJr36xAcmXV2odvjGLyuptTX.s-1793502944.0087304-1.0.1.1-TL.d7_k.f5ywEJ6wP..bqNqO8BYiO2RdRe1ZI1Qc2xETd372LMqr.9Brp9M5WOdyTGEhDdMuYJWlaGu7nnv3RlM.tbvF3GxFQDVIz3AjvYXJa4Ps8A2rdSNLojjIvvnd",
+      "name": "cf_clearance",
+      "value": "ClXbaMr5ZP3peAZyTp2GSuJPEHQO0Vm-PDFarq8Ue_b4YECFsgxqb1o6kmwEsNTiaMPdiC_Y12ITbl93Qu-hotzSq42gf5-I14nys4FwKkGOXJTKQNgGNB_iWVQ8UhzG-nvsngOys6ZCjpHBmeYZt1m6Sa-6VpShiGCrsS5o0eqMF7HgSjMMHUgXLTLWAxvkB2wRTx8Kom4Tm9C6B1bAOGyIllph9zTKT4ooBjm3EnsUNHDoFrI3R0Twnp9FilbOrQ-5Ag3OovKlv2k7CCIUFczojUYUI6H_aOI55ECEIGRS4n-5H8U-xtmRpNbJWQT4cDlMSfuK3ISRUC6q4SWJPYIYjbvV55MsjPkH92kXRF8THgG_rw61UQkFJVzuIvXEaq-1MjBvbI1md18K3vLHightuncUcHi33CjD-DHR-9TRIgmssa8w7EAj623KJ84Kx20i4GGg0KY_BJnRORrAtEryHN4iHE6A5eGa0BoT-THdpZ4_NnFX2Q1KfkrLWr6LDkNmjTcPfiUjkR5pLDNjdDoZYEixtTJChD7nqNAh5UsvZ1jyTogcSl2C8MeihO_uwJfFh-kE95MaRjwaLPtu411T9QEemkaLu_uRMJ6-qRyKw6yiC9ob3OTkgW6mLnZp7CxVdk_UfOc3e6hg1A3V5lVlCy0EOIVsuGM9d0IAJadYem_qF75sZUhBpPeDwRWjXr19Sml9bGNB2t6JTqr32xSEPwQYseIVdS4_olJ4oH4Ieegkvgo-KjvXR5NPYAMQ2DWFZPojEJQ6-GblJLrliXLjw7XGUifJdwMV57LLvgyEDKQ7N-n2G8FquwFJ-Euvdy78hbIYw6MEag",
       "domain": ".ademe.fr",
       "path": "/",
-      "expires": 1793504744.020159,
+      "expires": 1828047950.78942,
+      "size": 858,
+      "httpOnly": true,
+      "secure": true,
+      "session": false,
+      "sameSite": "None",
+      "priority": "Medium",
+      "sourceScheme": "Secure",
+      "partitionKey": "https://ademe.fr",
+      "sameParty": false
+    },
+    {
+      "name": "PHPSESSID",
+      "value": "19e213ba8ad4d9a60d685eb13e45a2fc",
+      "domain": "www.territoires-climat.ademe.fr",
+      "path": "/",
+      "expires": -1,
+      "size": 41,
+      "httpOnly": true,
+      "secure": false,
+      "session": true,
+      "sameSite": "Lax",
+      "priority": "Medium",
+      "sourceScheme": "Secure",
+      "sameParty": false
+    },
+    {
+      "name": "__cf_bm",
+      "value": "ZptGeaQ1uus8CQlxmfHQ4LBvAXzhszoxYni4rh_gJBM-1796511950.7869945-1.0.1.1-taY4q6.tF3XPi8KEDH3_vAQdX0M98nCuU885zSJrO8ULj6mMHyHB6Zx6akOfAXBl9U0PlA53yDd2Dfdk7BHnfP7GkLNGiu0cXxCDE4XQ6MYyj25sS8ayeBgLvsXVOUSY",
+      "domain": ".ademe.fr",
+      "path": "/",
+      "expires": 1796513750.78952,
       "size": 206,
       "httpOnly": true,
       "secure": true,
@@ -39,18 +94,25 @@
       "sameSite": "None",
       "priority": "Medium",
       "sourceScheme": "Secure",
+      "partitionKey": "https://ademe.fr",
       "sameParty": false
     }
   ],
   "headers": {
-    "cache-control": "public, max-age=0, must-revalidate",
-    "cf-cache-status": "HIT",
-    "cf-ray": "a537bc977eb287ac-IAD",
+    "cache-control": "max-age=0, must-revalidate, private",
+    "cf-cache-status": "DYNAMIC",
+    "cf-ray": "a656b2a88b3c0197-CDG",
     "content-encoding": "gzip",
-    "content-type": "text/html",
-    "date": "Sun, 01 Nov 2026 03:15:43 GMT",
+    "content-type": "text/html; charset=UTF-8",
+    "date": "Sat, 05 Dec 2026 23:05:50 GMT",
+    "expires": "Sat, 05 Dec 2026 23:05:50 GMT",
+    "permissions-policy": "geolocation=(self), microphone=(), camera=(), fullscreen=*",
     "server": "cloudflare",
-    "set-cookie": "__cf_bm=rh24VME_DrXCVNUgKGzY8dqkghE8mzh2qn9XHWWRXmI-1793502943.9209278-1.0.1.1-gi2aM9cVpaanmPUcTlD73z_IyF93a6muZaoDYntY.R8XgjFhn1f_DwWMyx_TzAwDcDB.ImxX48YN301ksiS9SirX482V3Wzg_sXQ_586P0UH.j8EKbnHqjG80llYmXiA; HttpOnly; SameSite=None; Secure; Path=/; Domain=ademe.fr; Expires=Sun, 01 Nov 2026 03:45:43 GMT"
+    "server-timing": "intid;desc=0379305da78f9d97",
+    "set-cookie": "PHPSESSID=19e213ba8ad4d9a60d685eb13e45a2fc; path=/; httponly; samesite=lax\n__cf_bm=gQunUftplSrGzMRblXPMeLZSE5gob94Rb0qYYQTiFGo-1796511950.1628273-1.0.1.1-BEekID33UCM6JLB8yZLeo.8gr9S0sBeIA5pkIf8OHCpvv13Hl_f4Sxs2UiOnR3vzCCmCSX0aQy5ckK41CKd0riMOfB4xbx4g.8NQkh7ow3_6Djj6rdqQBKpXpTKgJAMY; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=ademe.fr; Expires=Sat, 05 Dec 2026 23:35:50 GMT",
+    "strict-transport-security": "max-age=16070400; includeSubDomains; preload",
+    "x-content-type-options": "nosniff",
+    "x-xss-protection": "1; mode=block"
   },
   "endpoints": [
     {
@@ -74,8 +136,64 @@
       }
     },
     {
-      "hostname": "maintenance.ademe.fr",
-      "ip": "104.18.1.202",
+      "hostname": "tarteaucitron.io",
+      "ip": "51.68.111.231",
+      "geoip": {
+        "continent": {
+          "code": "EU",
+          "geoname_id": 6255148,
+          "names": {
+            "de": "Europa",
+            "en": "Europe",
+            "es": "Europa",
+            "fr": "Europe",
+            "ja": "ヨーロッパ",
+            "pt-BR": "Europa",
+            "ru": "Европа",
+            "zh-CN": "欧洲"
+          }
+        },
+        "country": {
+          "geoname_id": 3017382,
+          "is_in_european_union": true,
+          "iso_code": "FR",
+          "names": {
+            "de": "Frankreich",
+            "en": "France",
+            "es": "Francia",
+            "fr": "France",
+            "ja": "フランス共和国",
+            "pt-BR": "França",
+            "ru": "Франция",
+            "zh-CN": "法国"
+          }
+        },
+        "location": {
+          "accuracy_radius": 500,
+          "latitude": 48.8582,
+          "longitude": 2.3387,
+          "time_zone": "Europe/Paris"
+        },
+        "registered_country": {
+          "geoname_id": 3017382,
+          "is_in_european_union": true,
+          "iso_code": "FR",
+          "names": {
+            "de": "Frankreich",
+            "en": "France",
+            "es": "Francia",
+            "fr": "France",
+            "ja": "フランス共和国",
+            "pt-BR": "França",
+            "ru": "Франция",
+            "zh-CN": "法国"
+          }
+        }
+      }
+    },
+    {
+      "hostname": "cdnjs.cloudflare.com",
+      "ip": "104.17.25.14",
       "geoip": {
         "registered_country": {
           "geoname_id": 6252001,
@@ -89,6 +207,282 @@
             "pt-BR": "EUA",
             "ru": "США",
             "zh-CN": "美国"
+          }
+        }
+      }
+    },
+    {
+      "hostname": "cdntag.tarteaucitron.io",
+      "ip": "51.68.111.231",
+      "geoip": {
+        "continent": {
+          "code": "EU",
+          "geoname_id": 6255148,
+          "names": {
+            "de": "Europa",
+            "en": "Europe",
+            "es": "Europa",
+            "fr": "Europe",
+            "ja": "ヨーロッパ",
+            "pt-BR": "Europa",
+            "ru": "Европа",
+            "zh-CN": "欧洲"
+          }
+        },
+        "country": {
+          "geoname_id": 3017382,
+          "is_in_european_union": true,
+          "iso_code": "FR",
+          "names": {
+            "de": "Frankreich",
+            "en": "France",
+            "es": "Francia",
+            "fr": "France",
+            "ja": "フランス共和国",
+            "pt-BR": "França",
+            "ru": "Франция",
+            "zh-CN": "法国"
+          }
+        },
+        "location": {
+          "accuracy_radius": 500,
+          "latitude": 48.8582,
+          "longitude": 2.3387,
+          "time_zone": "Europe/Paris"
+        },
+        "registered_country": {
+          "geoname_id": 3017382,
+          "is_in_european_union": true,
+          "iso_code": "FR",
+          "names": {
+            "de": "Frankreich",
+            "en": "France",
+            "es": "Francia",
+            "fr": "France",
+            "ja": "フランス共和国",
+            "pt-BR": "França",
+            "ru": "Франция",
+            "zh-CN": "法国"
+          }
+        }
+      }
+    },
+    {
+      "hostname": "www.google.com",
+      "ip": "142.251.153.119",
+      "geoip": {
+        "continent": {
+          "code": "NA",
+          "geoname_id": 6255149,
+          "names": {
+            "de": "Nordamerika",
+            "en": "North America",
+            "es": "Norteamérica",
+            "fr": "Amérique du Nord",
+            "ja": "北アメリカ",
+            "pt-BR": "América do Norte",
+            "ru": "Северная Америка",
+            "zh-CN": "北美洲"
+          }
+        },
+        "country": {
+          "geoname_id": 6252001,
+          "iso_code": "US",
+          "names": {
+            "de": "USA",
+            "en": "United States",
+            "es": "Estados Unidos",
+            "fr": "États-Unis",
+            "ja": "アメリカ",
+            "pt-BR": "EUA",
+            "ru": "США",
+            "zh-CN": "美国"
+          }
+        },
+        "location": {
+          "accuracy_radius": 1000,
+          "latitude": 37.751,
+          "longitude": -97.822,
+          "time_zone": "America/Chicago"
+        },
+        "registered_country": {
+          "geoname_id": 6252001,
+          "iso_code": "US",
+          "names": {
+            "de": "USA",
+            "en": "United States",
+            "es": "Estados Unidos",
+            "fr": "États-Unis",
+            "ja": "アメリカ",
+            "pt-BR": "EUA",
+            "ru": "США",
+            "zh-CN": "美国"
+          }
+        }
+      }
+    },
+    {
+      "hostname": "www.gstatic.com",
+      "ip": "142.251.151.120",
+      "geoip": {
+        "continent": {
+          "code": "NA",
+          "geoname_id": 6255149,
+          "names": {
+            "de": "Nordamerika",
+            "en": "North America",
+            "es": "Norteamérica",
+            "fr": "Amérique du Nord",
+            "ja": "北アメリカ",
+            "pt-BR": "América do Norte",
+            "ru": "Северная Америка",
+            "zh-CN": "北美洲"
+          }
+        },
+        "country": {
+          "geoname_id": 6252001,
+          "iso_code": "US",
+          "names": {
+            "de": "USA",
+            "en": "United States",
+            "es": "Estados Unidos",
+            "fr": "États-Unis",
+            "ja": "アメリカ",
+            "pt-BR": "EUA",
+            "ru": "США",
+            "zh-CN": "美国"
+          }
+        },
+        "location": {
+          "accuracy_radius": 1000,
+          "latitude": 37.751,
+          "longitude": -97.822,
+          "time_zone": "America/Chicago"
+        },
+        "registered_country": {
+          "geoname_id": 6252001,
+          "iso_code": "US",
+          "names": {
+            "de": "USA",
+            "en": "United States",
+            "es": "Estados Unidos",
+            "fr": "États-Unis",
+            "ja": "アメリカ",
+            "pt-BR": "EUA",
+            "ru": "США",
+            "zh-CN": "美国"
+          }
+        }
+      }
+    },
+    {
+      "hostname": "cdn.tarteaucitron.io",
+      "ip": "51.68.111.234",
+      "geoip": {
+        "continent": {
+          "code": "EU",
+          "geoname_id": 6255148,
+          "names": {
+            "de": "Europa",
+            "en": "Europe",
+            "es": "Europa",
+            "fr": "Europe",
+            "ja": "ヨーロッパ",
+            "pt-BR": "Europa",
+            "ru": "Европа",
+            "zh-CN": "欧洲"
+          }
+        },
+        "country": {
+          "geoname_id": 3017382,
+          "is_in_european_union": true,
+          "iso_code": "FR",
+          "names": {
+            "de": "Frankreich",
+            "en": "France",
+            "es": "Francia",
+            "fr": "France",
+            "ja": "フランス共和国",
+            "pt-BR": "França",
+            "ru": "Франция",
+            "zh-CN": "法国"
+          }
+        },
+        "location": {
+          "accuracy_radius": 500,
+          "latitude": 48.8582,
+          "longitude": 2.3387,
+          "time_zone": "Europe/Paris"
+        },
+        "registered_country": {
+          "geoname_id": 3017382,
+          "is_in_european_union": true,
+          "iso_code": "FR",
+          "names": {
+            "de": "Frankreich",
+            "en": "France",
+            "es": "Francia",
+            "fr": "France",
+            "ja": "フランス共和国",
+            "pt-BR": "França",
+            "ru": "Франция",
+            "zh-CN": "法国"
+          }
+        }
+      }
+    },
+    {
+      "hostname": "logs.tarteaucitron.io",
+      "ip": "51.68.111.231",
+      "geoip": {
+        "continent": {
+          "code": "EU",
+          "geoname_id": 6255148,
+          "names": {
+            "de": "Europa",
+            "en": "Europe",
+            "es": "Europa",
+            "fr": "Europe",
+            "ja": "ヨーロッパ",
+            "pt-BR": "Europa",
+            "ru": "Европа",
+            "zh-CN": "欧洲"
+          }
+        },
+        "country": {
+          "geoname_id": 3017382,
+          "is_in_european_union": true,
+          "iso_code": "FR",
+          "names": {
+            "de": "Frankreich",
+            "en": "France",
+            "es": "Francia",
+            "fr": "France",
+            "ja": "フランス共和国",
+            "pt-BR": "França",
+            "ru": "Франция",
+            "zh-CN": "法国"
+          }
+        },
+        "location": {
+          "accuracy_radius": 500,
+          "latitude": 48.8582,
+          "longitude": 2.3387,
+          "time_zone": "Europe/Paris"
+        },
+        "registered_country": {
+          "geoname_id": 3017382,
+          "is_in_european_union": true,
+          "iso_code": "FR",
+          "names": {
+            "de": "Frankreich",
+            "en": "France",
+            "es": "Francia",
+            "fr": "France",
+            "ja": "フランス共和国",
+            "pt-BR": "França",
+            "ru": "Франция",
+            "zh-CN": "法国"
           }
         }
       }
