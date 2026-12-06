@@ -18,15 +18,15 @@
     },
     {
       "type": "unknown",
-      "url": "https://cdn.tarteaucitron.io/css/tarteaucitron.min.css?v=1.37.0"
+      "url": "https://cdn.tarteaucitron.io/css/tarteaucitron.min.css?v=1.38.0"
     },
     {
       "type": "unknown",
-      "url": "https://cdn.tarteaucitron.io/lang/tarteaucitron.fr.min.js?v=1.37.0"
+      "url": "https://cdn.tarteaucitron.io/lang/tarteaucitron.fr.min.js?v=1.38.0"
     },
     {
       "type": "unknown",
-      "url": "https://cdn.tarteaucitron.io/tarteaucitron.services.min.js?v=1.37.0"
+      "url": "https://cdn.tarteaucitron.io/tarteaucitron.services.min.js?v=1.38.0"
     },
     {
       "type": "unknown",
@@ -36,11 +36,11 @@
   "cookies": [
     {
       "name": "cf_clearance",
-      "value": "Co_xO_eLZ6W0kkzJrzGSA0AfSi5s5hZ1s8eBGfOMl_AKSKfZXKLamSRlPDLI09LneZGs3RVKywEUFIh125W3cmHFgxecMc-BgFpTWgrsiNdjC8Ak_TUGdfwtArSP_wTYf_I9Tgg5pdtQub2FrGczEg5fY6JBda0mrJArWmAtblAvhmo6qm0kM0gNXAVR_kQwlWFZ4-Jlx_zpShbXS0BRRKK0RK95W_w2GpZmBvgw0kRRUXQzdnk0IZnAR6eSz1nlh3xaLUTfb71fFiQsD6PwpOX51oY8Qz9e4nahO6ofJ3C1gABiXQ0WJkaA1JDZrwNDwRPfyA50XGrxOrr_pJiFSESddfnL_FafYUQjQyKEfJoL_CNCr1ED7qua7-p-b_1-cYAJjeIDZDiDSotiqc9JZf7Hm3Bm_fxsmDHjhh2b7LPNIvY_IKm9WbOxL-qyTVAVDBbOLlW07vYmlRbKWxbmOYdbNe3-kXiqx5NeODwlbU_mfyrPSwU132falEX1Eb5uXJgM9lI5E8Z1qM9_9EQ98eBDVLr6zq1qewZklpOFKPFMKXOu4C66k9-8Rv7FXwnZeApDnomu20gksf18ZxekP8Yq9PNa7tCaBZSX0V3wWKNhq-nVPyysGZw_lbzpgF2k2n1MTRVLsEeFrgN1hqypxHYFJp17tgx9fTNNYYd_IEl8PjNJYEN55P0m9H1EN373IMuxuy6663M29P5WZf3ViYcNcmiWlrxMSytcWyF80HRjRhsDQM9FQw",
+      "value": "Cip9kx3PHXTbg-T-OdR1VXFbfuRQJpmncQSAaPMpUTsbKUdK2qjPERlr8tOajc0kctDAumS4G_vzPNVLBl6DRmlzIIsU-fGtGjc5QBPGVTiWDAxpxIuTLmny1_olV0WgJU2BtmuLxRWX1FgXtL5mtUThB5SOamCZp0hpfYRMDjX6TMou4xaT35a__YhVXrR1GObCaF5ObrgZYX7yogixKqlZFuCF-ekCxkIpB2FL4RTApiYU5llu-rxzYMjOSwmmGZha7Q40rg2VjaHyJgR3a5Dlb78c4PqAiyfKSB4xHjsmHiA5F0wkmjYJWVLqDVOOFnBl_mcQ5VxxyexNV3AZbGnqgE_eEhv0EHX_CHl2YBJYypL27nQzFebNQLzWFjXn7T2KxPq_TVsgjwILIQJ60Mi4R9Iy2Rh2bnpUqguDTZe9IDvHNNp-IVX-3CrmpZunYGeG6BzWdCbF5f054vMbq8AzWxDv1IqV2SPdombZTiFgJB7FVD84WK4lUEF6QZQXq-7pzrlpKGb8-vp_D6NAIAN5GeB4iazlaQBKnMEkv6bm7XCvYHbwrn8Nj10Tahd2oGSQfBWqrN7GKwOEoXHvkMt6gCO03ZMTaINmld4vgME9NA131NbVJwhRFwqF3f_3kIpIZuDKyG3SbkpzZPmqUvhigUrYv3ZWCo4ddOg1jGpBW1eGvM6FJk1FUI2PMnIZuyPiJxQ6aTWmTmr5Q2gNuJnPwPxVwcXrVzSH2K3vV2e1CrH8GqnJI3QoCNwI9VCdLNYc51bej5j0qxAIQXdX-ka8w85NksnCfNT50X5j9LFwT3LET4zQeZ-GFSTxNnEw_q1DgIO6bhFDNQ",
       "domain": ".ademe.fr",
       "path": "/",
-      "expires": 1826859938.255841,
-      "size": 770,
+      "expires": 1828072445.719702,
+      "size": 858,
       "httpOnly": true,
       "secure": true,
       "session": false,
@@ -52,11 +52,11 @@
     },
     {
       "name": "__cf_bm",
-      "value": "ZlKA8T5Ry0.7.5oigsWl8.RoCB.GI98XUgOjNMv48D0-1795323938.245471-1.0.1.1-FVjSjwfV5l7RGh2cBypaO_Ebd5I1CqEJslhlsxNG0o4lsxq6xotjc4Tjjs.vRMf0CbEUHb2uDK_3BXf0Af0ep3GzPOr0396sVvigR.HUDeAky81.xzPyrD9CBfcilen6",
+      "value": "EcmEqLTpL_1LVPT_rxLOSlewvO0M2NZzcezqPxt8DG8-1796536445.7105596-1.0.1.1-u35OtjcVy3RLQw9X6mvC9v0WvqjcMN7kdS4wREJpXHwUbyujwcDx.vs28jw3SqRwFBOMnTV9D8zDNa6tuej96rTfhdc02.OsLxICP61UhXSKulRbD.3TDEAKqaATNxIk",
       "domain": ".ademe.fr",
       "path": "/",
-      "expires": 1795325738.255942,
-      "size": 205,
+      "expires": 1796538245.719818,
+      "size": 206,
       "httpOnly": true,
       "secure": true,
       "session": false,
@@ -70,24 +70,24 @@
   "headers": {
     "cache-control": "max-age=10800, public",
     "cf-cache-status": "DYNAMIC",
-    "cf-ray": "a5e56672db79db78-CDG",
+    "cf-ray": "a65908aeebf1b6bc-CDG",
     "content-encoding": "gzip",
     "content-language": "fr",
     "content-security-policy": "frame-ancestors 'self';",
     "content-type": "text/html; charset=utf-8",
-    "date": "Sun, 22 Nov 2026 05:05:37 GMT",
+    "date": "Sun, 06 Dec 2026 05:54:05 GMT",
     "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
-    "last-modified": "Fri, 20 Nov 2026 08:09:10 GMT",
+    "last-modified": "Mon, 30 Nov 2026 17:20:23 GMT",
     "permissions-policy": "geolocation=(self), microphone=(), camera=(), fullscreen=*",
     "referrer-policy": "strict-origin",
     "server": "cloudflare",
-    "set-cookie": "__cf_bm=73MXuSPktTKfXZtmYtA_WRozUH_2OmbwFW05a7FKQJM-1795323937.7363408-1.0.1.1-7aBH2u.bTIwMzljK0KSoo8gGWP5tRO29jLf.nPh3tDeVKjF.BuNs0KQZH1DlI8vBmXPHfU14yNC2M2XmZp1cZ.bA2yh4MVkoy3tuJl0cZIRWsPQbZS7r7d9aMCuzoulg; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=ademe.fr; Expires=Sun, 22 Nov 2026 05:35:37 GMT",
+    "set-cookie": "__cf_bm=YxtT.mQZHjBUqY8PUW4TaQQyElIjhzl7tka6OtEmdlQ-1796536445.2631042-1.0.1.1-atdSH2IjU7AfU6EgpWSZR_v.37kLN6LLeys6K0ZMvCAQ6wNwpnQVgIa7jCJuy6DDFOd5x6QWe1R96vQH2X8jS.hj9Xl4M1CoyXO_bdpMGqDhLpKM6FwkcsEbewxxBi1a; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=ademe.fr; Expires=Sun, 06 Dec 2026 06:24:05 GMT",
     "strict-transport-security": "max-age=16070400; includeSubDomains; preload",
     "vary": "Cookie,Origin",
     "x-content-security-policy": "default-src 'self' ; script-src 'self' 'unsafe-inline' 'unsafe-eval'; object-src 'none' ; style-src 'self' 'unsafe-inline' 'unsafe-eval'; img-src 'self' 'unsafe-inline' 'unsafe-eval'; report-uri /report-csp-violation",
     "x-content-type-options": "nosniff",
     "x-drupal-cache": "HIT",
-    "x-drupal-dynamic-cache": "HIT",
+    "x-drupal-dynamic-cache": "MISS",
     "x-frame-options": "SAMEORIGIN",
     "x-webkit-csp": "default-src 'self' ; script-src 'self' 'unsafe-inline' 'unsafe-eval'; object-src 'none' ; style-src 'self' 'unsafe-inline' 'unsafe-eval'; img-src 'self' 'unsafe-inline' 'unsafe-eval'; report-uri /report-csp-violation",
     "x-xss-protection": "1; mode=block"
@@ -227,7 +227,7 @@
     },
     {
       "hostname": "www.googletagmanager.com",
-      "ip": "172.217.22.72",
+      "ip": "172.217.16.232",
       "geoip": {
         "continent": {
           "code": "NA",
