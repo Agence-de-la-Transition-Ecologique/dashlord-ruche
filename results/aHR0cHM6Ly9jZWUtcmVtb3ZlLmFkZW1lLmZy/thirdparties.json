@@ -1,0 +1,55 @@
+{
+  "trackers": [],
+  "cookies": [
+    {
+      "name": "__cf_bm",
+      "value": ".qFKkHobuySkXCJqq_DU7pmsqnokrtVCJUkyzvQGZ7g-1796532629.193147-1.0.1.1-Hhzhdj31G4mCJlj8nEU5H2xjBKSX9c.UW9JsneTIPCYCgF361QmFbkWXvPL95hqx8MhYbpFkp3Q8UZwSWADmZKpZ_0NFdx2AhoL2SNXp_zj8xy7CJvbfUHRmpDZa27Ss",
+      "domain": ".ademe.fr",
+      "path": "/",
+      "expires": 1796534429.199233,
+      "size": 205,
+      "httpOnly": true,
+      "secure": true,
+      "session": false,
+      "sameSite": "None",
+      "priority": "Medium",
+      "sourceScheme": "Secure",
+      "partitionKey": "https://ademe.fr",
+      "sameParty": false
+    }
+  ],
+  "headers": {
+    "cf-cache-status": "DYNAMIC",
+    "cf-ray": "a658ab82be3bdd33-CDG",
+    "content-encoding": "gzip",
+    "content-type": "text/html; charset=UTF-8",
+    "date": "Sun, 06 Dec 2026 04:50:29 GMT",
+    "last-modified": "Sat, 05 Dec 2026 22:14:07 GMT",
+    "server": "cloudflare",
+    "set-cookie": "__cf_bm=lfCDTLhj9aBPQbcLS3EBeTzYUYbbiLcwKZxbqP4eCwc-1796532628.9162095-1.0.1.1-Pt8u47jei9jcRFjPr58cSQ6mYUjgBM7RcBMbyzfXrB_rLpHTdWW2ayd9zMxLSNIQchJYuDWaBrL.BMHxkILxP8k9Q_lfDcgFb3RmKElp.3jE5.wMIUhMqPu.Dx0Za7gq; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=ademe.fr; Expires=Sun, 06 Dec 2026 05:20:29 GMT",
+    "vary": "User-Agent,Accept-Encoding,Referer",
+    "x-powered-by": "PHP/8.3.37\nPleskLin"
+  },
+  "endpoints": [
+    {
+      "hostname": "cee-remove.ademe.fr",
+      "ip": "104.18.1.202",
+      "geoip": {
+        "registered_country": {
+          "geoname_id": 6252001,
+          "iso_code": "US",
+          "names": {
+            "de": "USA",
+            "en": "United States",
+            "es": "Estados Unidos",
+            "fr": "États-Unis",
+            "ja": "アメリカ",
+            "pt-BR": "EUA",
+            "ru": "США",
+            "zh-CN": "美国"
+          }
+        }
+      }
+    }
+  ]
+}
