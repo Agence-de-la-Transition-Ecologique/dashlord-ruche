@@ -18,15 +18,15 @@
     },
     {
       "type": "unknown",
-      "url": "https://cdn.tarteaucitron.io/css/tarteaucitron.min.css?v=1.37.0"
+      "url": "https://cdn.tarteaucitron.io/css/tarteaucitron.min.css?v=1.38.0"
     },
     {
       "type": "unknown",
-      "url": "https://cdn.tarteaucitron.io/lang/tarteaucitron.fr.min.js?v=1.37.0"
+      "url": "https://cdn.tarteaucitron.io/lang/tarteaucitron.fr.min.js?v=1.38.0"
     },
     {
       "type": "unknown",
-      "url": "https://cdn.tarteaucitron.io/tarteaucitron.services.min.js?v=1.37.0"
+      "url": "https://cdn.tarteaucitron.io/tarteaucitron.services.min.js?v=1.38.0"
     },
     {
       "type": "unknown",
@@ -36,11 +36,11 @@
   "cookies": [
     {
       "name": "__cf_bm",
-      "value": "iJIGiwvDNEobTfQ0hpsx.sh9fB5EEoKKcc5meqBADCg-1795323273.6739886-1.0.1.1-gzz7_TxNDraqfCb3lLvaCgdQ0vhGr3_BdBQtWTeVoveCtVI_yXLzQ.XshWVQVwjzTwXVd292d_v5Hs8VKVT8LVGOs29aLaCbTIa9k5.P7qkRJonaX68bCJdO3QiyuAsx",
+      "value": "TuWWT1bp1jPJjLJBNrqQDpOTjbF3758Ymr.5IHrCEd4-1796535844.065347-1.0.1.1-14qvVbuDn1V6w_Ix3tU7R7NobCwYTHoja_4I.Kd5MJJLbMQzKxURksOFLoNuU4rhrPKONTmoiCNiVJtsfaKcfuvAPz0F0ydafadg3ZhGSdDiWx1__0o8_pUix.vOxD0e",
       "domain": ".ademe.fr",
       "path": "/",
-      "expires": 1795325073.686543,
-      "size": 206,
+      "expires": 1796537644.075353,
+      "size": 205,
       "httpOnly": true,
       "secure": true,
       "session": false,
@@ -54,30 +54,30 @@
   "headers": {
     "cache-control": "max-age=10800, public",
     "cf-cache-status": "DYNAMIC",
-    "cf-ray": "a5e5563a69c77008-CDG",
+    "cf-ray": "a658f9fefe226cdf-CDG",
     "content-encoding": "gzip",
     "content-language": "fr",
     "content-security-policy": "frame-ancestors 'self';",
     "content-type": "text/html; charset=UTF-8",
-    "date": "Sun, 22 Nov 2026 04:54:33 GMT",
+    "date": "Sun, 06 Dec 2026 05:44:03 GMT",
     "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
-    "last-modified": "Fri, 20 Nov 2026 12:04:08 GMT",
+    "last-modified": "Mon, 30 Nov 2026 09:51:16 GMT",
     "permissions-policy": "geolocation=(self), microphone=(), camera=(), fullscreen=*",
     "referrer-policy": "strict-origin",
     "server": "cloudflare",
-    "set-cookie": "__cf_bm=ITrtgdC440ockky2FpqWORMDHrGY0Rg1AqkBe_tgjBM-1795323273.3500893-1.0.1.1-3FjRsCN4LIg2bqG67pQS_Q_fv8scYdvBpyV8SnMec3qZQSgz2X5uPte6yEuldz0EqsirCVtBG79xzJ.7S2ypgfX3_KJhMLm_QA7tgKss9MwWVOvPRzgNwO5DQljPLMS3; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=ademe.fr; Expires=Sun, 22 Nov 2026 05:24:33 GMT",
+    "set-cookie": "__cf_bm=A6djUGgJ8gFHscHN843XneuOFHWVW.h8LehORcU8hoA-1796535843.6760228-1.0.1.1-K84JQTsgLFzLJSTFVdQsUbKFPek4ScZ1jMX5bxAIr9lxFBNgRfQcyyKXyuq7jW2nzaHMtCTtkohOcHLh0ZPbp5.UUG102chlufp4z56XvmyZMLm6pSXX.t6.O7HISnsc; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=ademe.fr; Expires=Sun, 06 Dec 2026 06:14:03 GMT",
     "strict-transport-security": "max-age=16070400; includeSubDomains; preload",
     "vary": "Cookie,Origin",
     "x-content-type-options": "nosniff",
     "x-drupal-cache": "HIT",
-    "x-drupal-dynamic-cache": "HIT",
+    "x-drupal-dynamic-cache": "MISS",
     "x-frame-options": "SAMEORIGIN",
     "x-xss-protection": "1; mode=block"
   },
   "endpoints": [
     {
       "hostname": "affichage-environnemental.ademe.fr",
-      "ip": "104.18.0.202",
+      "ip": "104.18.1.202",
       "geoip": {
         "registered_country": {
           "geoname_id": 6252001,
@@ -209,7 +209,7 @@
     },
     {
       "hostname": "www.googletagmanager.com",
-      "ip": "172.217.22.72",
+      "ip": "172.217.16.232",
       "geoip": {
         "continent": {
           "code": "NA",
