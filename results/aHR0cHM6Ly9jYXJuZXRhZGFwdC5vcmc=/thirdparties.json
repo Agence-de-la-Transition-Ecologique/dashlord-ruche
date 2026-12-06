@@ -10,15 +10,15 @@
     },
     {
       "type": "unknown",
-      "url": "https://maintenance.ademe.fr/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a656be9d4a75b67b"
+      "url": "https://maintenance.ademe.fr/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a65921c9c9bebb28"
     },
     {
       "type": "unknown",
-      "url": "https://maintenance.ademe.fr/cdn-cgi/challenge-platform/h/g/scripts/precursor/8eb8d769d22a/main.js?ray=a656be9d4a75b67b"
+      "url": "https://maintenance.ademe.fr/cdn-cgi/challenge-platform/h/g/scripts/precursor/8eb8d769d22a/main.js?ray=a65921c9c9bebb28"
     },
     {
       "type": "unknown",
-      "url": "https://maintenance.ademe.fr/cdn-cgi/challenge-platform/h/g/precursor/8eb8d769d22a/0.7583228276859666:1796510140:11ZO4lQUXiPD69o6PMWIVnMbIIFKWJRuRmNFUR2W_7s/a656be9d4a75b67b"
+      "url": "https://maintenance.ademe.fr/cdn-cgi/challenge-platform/h/g/precursor/8eb8d769d22a/0.00002541011678791616:1796535354:3jRhIjHAQp4ReVPUf84uZwIFR2zarrIrcPiCTNVsvNQ/a65921c9c9bebb28"
     },
     {
       "type": "unknown",
@@ -28,10 +28,10 @@
   "cookies": [
     {
       "name": "__cf_bm",
-      "value": "ISwJRtq0udg9tDAz.GS8f.eoCgmC_nyAsXthep0CWBQ-1796512439.9526403-1.0.1.1-I1AuN5764P6q7lhozb_NrVlEITrzw7aKccb8VORDG0fuVjeIPhjYo7U_apvCrbs8Jz0c9F_krhLw.BgQmAIkRSSy25S92lAb00UxovaxPL.t3u_Tktjc3SxmQ9dU.G.u",
+      "value": "JvuxdGZNsPhDMcy5lv97OokUN6H79c2MWPW5j7LPNOY-1796537473.6283154-1.0.1.1-IAqWSnqzNtxySL5Gn.O0W41Hx05WnFxZKA3D6Deo1i05dsoNbDeRRZS6RO_hPjAFcgcZOcd.IV1nOGKTPU.YfuX4.VjTevm.Kg6HocledsA2tzc0pbr81fI.KQ5HQx25",
       "domain": ".ademe.fr",
       "path": "/",
-      "expires": 1796514239.956615,
+      "expires": 1796539273.640394,
       "size": 206,
       "httpOnly": true,
       "secure": true,
@@ -46,12 +46,12 @@
   "headers": {
     "cache-control": "public, max-age=0, must-revalidate",
     "cf-cache-status": "HIT",
-    "cf-ray": "a656be9d4a75b67b-CDG",
+    "cf-ray": "a65921c9c9bebb28-CDG",
     "content-encoding": "gzip",
     "content-type": "text/html",
-    "date": "Sat, 05 Dec 2026 23:13:59 GMT",
+    "date": "Sun, 06 Dec 2026 06:11:13 GMT",
     "server": "cloudflare",
-    "set-cookie": "__cf_bm=Ro7ywPttXPLIJV9510gezOTLA1OJ6qo793gkU78NmcE-1796512439.888837-1.0.1.1-iQzB78r6Yf_c4kL2auKIce9dCAkSZyCob9JS.DOv1se5cTcDhNahlCKNRaGrH7aBgLO3z5PmjVt6KcN5BVVLBv6AikVsOcMuYbQlWUvfBnIG3Kh3hIgSRFKbXCK6QGH1; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=ademe.fr; Expires=Sat, 05 Dec 2026 23:43:59 GMT"
+    "set-cookie": "__cf_bm=4Zb1n1z5pd_L7lSmRIUKWfJW7aHh8S6MhLnuMGwf0a4-1796537473.5643754-1.0.1.1-eyWJ9TxofbHqv9i59DMsdaR8IfYEbo3ASIbBw0TKhiWMb70yhdytV2eQ9SZvQZwsOzHpbIfmXdwYRcilssVv6SKWOerTrJ4Rujz_T9.IIXbKz1VpnrtIGO9TTw3IVm74; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=ademe.fr; Expires=Sun, 06 Dec 2026 06:41:13 GMT"
   },
   "endpoints": [
     {
